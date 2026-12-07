@@ -1,10 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 804 434" width="804" height="434" role="img" aria-labelledby="t d" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-weight="400">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 804 434" width="804" height="434" role="img" aria-labelledby="t d" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-weight="400">
   <title id="t">brief.nvim — Smart References &amp; Paste-Only in Rex</title>
   <desc id="d">Large clean files stage as compact file:start-end references. Press ge in the composer to expand or collapse inline snippets, and &lt;leader&gt;S to paste into Claude Code without pressing Enter.</desc>
   <style><![CDATA[
 svg{--chrome:#11111B;--tabActive:#1E1E2E;--tabBorder:#45475A;--tabInactiveBorder:#313244;--blockBg:#1E1E2E;--blockBorder:#313244;--blockFocus:#B4BEFE;--surface:#181825;--surfaceHi:#313244;--composerBg:#181825;--fg:#CDD6F4;--muted:#A6ADC8;--dim:#9399B2;--blue:#89B4FA;--cyan:#74C7EC;--purple:#CBA6F7;--green:#A6E3A1;--amber:#F9E2AF;--red:#F38BA8;--selection:#313244;--claude:#D97757;--claudePromptBg:#262637;--diffDelBg:#3B222C;--diffAddBg:#213529;--keyBg:#262637;--keyBorder:#89B4FA;--modeFg:#11111B}
 @media (prefers-color-scheme:light){svg{--chrome:#DCE0E8;--tabActive:#EFF1F5;--tabBorder:#BCC0CC;--tabInactiveBorder:#CCD0DA;--blockBg:#EFF1F5;--blockBorder:#CCD0DA;--blockFocus:#7287FD;--surface:#E6E9EF;--surfaceHi:#CCD0DA;--composerBg:#E6E9EF;--fg:#4C4F69;--muted:#5C5F77;--dim:#6C6F85;--blue:#1E66F5;--cyan:#04A5E5;--purple:#8839EF;--green:#40A02B;--amber:#DF8E1D;--red:#D20F39;--selection:#CCD0DA;--claude:#D97757;--claudePromptBg:#E6E9EF;--diffDelBg:#F5D5DC;--diffAddBg:#D6EBD4;--keyBg:#E6E9EF;--keyBorder:#1E66F5;--modeFg:#EFF1F5}}
 
+@font-face{font-family:'JetBrains Mono';src:url(data:font/ttf;base64,AAEAAAANAIAAAwBQR1NVQio7H6YAAADcAAABME9TLzIQ8QaBAAACDAAAAGBjbWFwUJpDGAAAAmwAAADUZ2FzcAAAABAAAANAAAAACGdseWbzRHhXAAADSAAAEFBoZWFkFJDxQwAAE5gAAAA2aGhlYQHKAVMAABPQAAAAJGhtdHiMoBleAAAT9AAAAPxsb2Nhe96AAQAAFPAAAACAbWF4cAC3Am8AABVwAAAAIG5hbWUCiAbwAAAVkAAAAC5wb3N0/2gAMwAAFcAAAAAgcHJlcGgGjIUAABXgAAAABwABAAAACgAwAEAAAkRGTFQADmxhdG4AGgAEAAAAAP//AAEAAAAEAAAAAP//AAEAAAABY2NtcAAIAAAAAgAAAAMABgAOAFIAaAB+AMQA2gAGAAAAAgAKACIAAwABABIAAQASAAAAAQAAAAEAAQABABsAAwABABIAAQAcAAAAAQAAAAIAAgABABMAGQAAAAEAAQAbAAEAAAABAAgAAgAIAAEAOQABAAEAGwABAAAAAQAIAAIACAABADkAAQABABsABgAAAAIACgAoAAMAAAABABIAAQAYAAEAAAAEAAEAAQAbAAEAAQA5AAMAAQASAAEAGAAAAAEAAAAFAAEAAQA5AAEAAQAbAAEAAAABAAgAAgAIAAEAOQABAAEAGwABAAAAAQAIAAIACAABADkAAQABABsABAJaAZAABQAAAooCWAAAAEsCigJYAAABXgAyAUAAAAIAAAkAAAAAAACgAAL/EAD46wAAAAgAAAAASkIAAADAAA3+/wP8/tQAAAP8ASwgAAGf39cAAAImAtoAAAAgAAUAAAABAAMAAQAAAAwABADIAAAALgAgAAQADgAgACkALwAyADUAOAA7AD4AQQBDAEUATABQAFIAaQB5AH4AtyAUICIjGCdv//8AAAAgACcAKwAxADQAOAA6AD0AQQBDAEUATABPAFIAXwBsAH4AtyAUICIjGCdv////4f/b/9r/2f/Y/9b/1f/U/9L/0f/Q/8r/yP/H/7v/uf+1/33gIeAU3R/YyQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAPAAMAWgAAAf4C2gADAAYACQAAMxEhESUhEQEBIVoBpP6iASz+wAEs/tQC2v0mMgI7/gACOwABAPYBrgFXAtoABQAAASc1MxUHAQIMYQsBrpaWlpYAAAEAuf+IAeUDSAASAAAFJiY1NTQ2NjcVDgIVFRQWFhcB5Y6eSYdcQF40M19AeCPOlbRin24XVQ9Vfk+0TX5TDwABAHP/iAGfA0gAEgAAFzU+AjU1NCYmJzUeAhUVFAZzQV4zNF5AXYZJnnhZD1N+TbRPflUPVRdun2K0lc4AAAEAQQBfAhcCNQALAAAlNSM1MzUzFTMVIxUBAL+/WL+/X8NQw8NQwwABAKX/YAF3AJcAAwAAFxMzA6VQgoKgATf+yQAAAQCMASIBzAFyAAMAABM1IRWMAUABIlBQAAABANn/9gF/AJwACwAABSImNTQ2MzIWFRQGASwmLS0mJi0tCiwlJy4uJyUsAAEAS/+SAg0DPgADAAAXATMBSwFjX/6dbgOs/FQAAAEAWgAAAhwC2gAKAAAzNTMRBzU3MxEzFVrGxqV7olICPZRke/14UgABAEgAAAIOAuQAGgAAMzU3NjY1NCYjIgYVIz4CMzIWFhUUBgcHIRVc3zk0QzpASVoCOWVDQmE0Qku0AU1c7T1fLD1GSD9CYTQzXkE+ek66UgAAAQBQAAAB9ALaAAsAACE1ITUBMwEVMzUzEQGa/rYBIWL+1/BaoI0Brf5AKLL+XAAAAQBV//YCAwLaACIAAAUiJiczFhYzMjY1NTQmIyIGByMTIRUhBzMHNDYzNhYVFRQGASpZcgpaBUA3Pz8/Pic6DVoFAYD+1wMcHEs/WWNyClxOKy9EPkc+RCkiAZRS8xovNgFvY0dhcQACAFD/9gIIAuUAGgA2AAAFIiYmNTQ2Nzc2NjU0JiMiBhUUFhcXFhYVFAYnMjY1NCYnJyYmNTQ2NjMyFhYVFAYHBwYGFRQWASxDYzZHTWEsMD82Nj8vKWFQSHdlPUcuK2BQSDJcPz9cMkhTYCktRwovWDtBXiUvFUQpMDg5MChEFC4lX0JZaVA/NStGFS8nWj84UiwsUjg/WSkvFEUqNkAAAgDZ//YBfwIwAAsAFwAAASImNTQ2MzIWFRQGAyImNTQ2MzIWFRQGASwlLi4lJi0tJiUuLiUmLS0BmikiIikpIiIp/lwpIiIpKSIiKQAAAgCq/2ABgQIwAAMAEQAAFxMzAxMiJjU0NjMzMhYVFAYjqlCCgighKisgFCArKiGgATf+yQI6KiEgKysgISoAAAIAVQCqAgMB6gADAAcAABM1IRUFNSEVVQGu/lIBrgGaUFDwUFAAAQBVAEECAwJTAAwAADc1JTY2NyYmJyU1BRVVATYTIQgJIhH+ygGuQVeYCQ0CAg0JmVrXZAAAAgAyAAACJgLaAAcAEAAAMxMzEyMnIwcTMycmJicGBgcyvnm9WzDdMEK4OBASAgISEALa/SbCwgEO4UBWDQ1WPwAAAQBY//YCBgLkAB8AAAUiJiY1ETQ2NjMyFhYVIzQmIyIGFREUFjMyNjUzFAYGATBCYTU1YUJCYDRaQTs7Q0M7O0FaNGAKMl9BAUpCXjIzXkE+Q0I+/rU+Q0M+QF8zAAEAZAAAAggC2gALAAAzESEVIRUhFSERIRVkAaT+tQEo/tgBSwLaUuJR/v1SAAABAHMAAAIXAtoABQAAMxEzESEVc1oBSgLa/XhSAAACAFj/9gIAAuQAEQAfAAAFIiYmNRE0NjYzMhYWFREUBgYnMjY1ETQmIyIGFREUFgEsQl8zM19CQl8zM19COz8/OzpAQAoyX0EBSkJeMjJeQf61QV8yUUM+AUo+Q0M+/rY+QwAAAgBcAAACJgLaAAwAFQAAMxEzMhYWFRQGBiMjEREzMjY1NCYjI1zrRGQ3N2REkZE7R0c7kQLaNWBCQWE1/tQBfUk9PkgAAAIAXAAAAiEC2gAOABcAADMRMzIWFhUUBgcTIwMjEREzMjY1NCYjI1ziQWI2TUKZaox1iDhERDiIAto1Xj9KahT+wAE2/soBh0c6O0YAAAEAPP+cAhz/5wADAAAXNSEVPAHgZEtL//8AtgKFAYgDEQAGADoAAAACAEH/9gH+AjAAHAAnAAAXIiY1NDYzMzU0JiMiBgcjNjYzMhYVESM1IzcUBicyNjU1IyIGFRQW/FdkZFWqPTgxQgVaCXRXX25YDw9dN0BSqC00PwpZTE1YNzM3KSNHVGJU/oZpDzxGR0AyTjIrLjUAAgBc//YCAwLaABYAJAAABSImNRcjFSMRMxUHMwc0NjMyFhUVFAYnMjY1NTQmIyIGFRUUFgFMRFISElpaAhQSU0NTZGRxOUJCOTdBQQpJPxVpAtqgfRU+Sm5foV5uTkRAlkBERj6WPkYAAAEAVf/2AgYCMAAdAAAFIiYmNTU0NjYzMhYXIyYmIyIGFRUUFjMyNjczBgYBMEJjNjZjQl90A1oDQTg7RkY7OEEDWgN0CjJfQZZCXjJmWDU5Qz6XPkQ6NFhmAAIAVf/2AfwC2gAWACQAAAUiJjU1NDYzMhYVJzMnNTMRIzUjNxQGJzI2NTU0JiMiBhUVFBYBDFJlZFNEUhIUAlpaEhJSJjhAQDg5QkIKbl6hX25KPhV9oP0maRU/SU5GPpY+RkRAlkBEAAACAFX/9gIDAjAAGQAjAAAFIiYmNTU0NjYzMhYWFRUhFRQWMzI2NzMGBhM1NCYjIgYVFSEBLEFhNTVhQUFhNf6qQj00QAdaCXUoQT49QgEFCjRfP5ZAXjQ0XkBhNUFFJSVFUQFDJUFGRkEdAAABADwAAAIXAtoAEwAAMxEjNTM1NDYzMxUjIgYVFTMVIxHcoKBSSKGhHyHh4QGdUl9BS1IdHV9S/mMAAgBY/0wB+wIwAB4ALAAAFzUzMjY1NTcjNxQGIyImNTU0NjMyFhUnMzUzERQGIwMyNjU1NCYjIgYVFRQWoa8qJwISEVBDVWJiVUNQERFZW1ElOEBAODk/P7RSJihGZA88Rm9edF5uRjwPaf3GSlYBJUY+aT5GREBpQEQAAAEAXAAAAf4C2gAWAAAzETMVFTMHNDYzMhYVESMRNCYjIgYVEVxaExNORVNiWj82OEEC2rRpFUFHZlj+jgFoO0FGQP6iAP//AFUAAAIrAwkCJgA7AAAABgA8DwAAAQAeAAACJgLaAA4AACEiJiY1ESM1IREUFjMzFQF3MEgouQETJiCvJkYvAe1S/cEiJ1IAAAEAQgAAAhYCMAAnAAAzETMVMwc0NjMyFhUnMwc0NjMyFhURIxE0JiMiBhURIxE0JiMiBhURQk8SDjEqLjIbKhMzKjQ5Ux0cGx9IHxwcHAImQhguNkQ+NhguNk5A/l4BoyImJSL+XAGjIyUlIv5cAAABAFwAAAH+AjAAFQAAMxEzFTMHNDYzMhYVESMRNCYjIgYVEVxaExNORVNiWj82OEECJmkVQUdmWP6OAWg7P0RA/qIAAAIAVf/4AgMCLgARAB8AAAUiJiY1NTQ2NjMyFhYVFRQGBicyNjU1NCYjIgYVFRQWASxCYDU1YEJCYDU1YEI7QkI7OkNDCDJfQZJCXjIyXkGTQV8yUEJAkkBCQkCSQEIAAAIAXP9MAgMCMAAXACUAABcRMxUzBzQ2MzIWFRUUBgYjIiY1FyMXFTcyNjU1NCYjIgYVFRQWXFoSElNEU2MtUThDVBIUAnk5QUE5N0JCtALaaRU/SW1foT9cMko+FX2g+ERAlkBERj6WPkYAAAIAWP9MAfwCMAAWACQAAAU1NyM3FAYjIiY1NTQ2MzIWFSczNTMRJzI2NTU0JiMiBhUVFBYBogIUElJEU2FiUkRSEhJa0jhAQDg5Pz+0oH0VPkpuX6FfbUk/FWn9JvhGPpY+RkRAlkBEAAABAG8AAAIWAjAAFQAAMxEzFTMHNDYzMhYVFSM1NCYjIgYVEW9YFR1NTFdnWj86OUECJmlBWVttXSEZQUVGQP6iAAABAFr/+AIIAi4ALAAABSImJiczFhYzMzI2NTQmJycmJjU0NjMzMhYXIyYmIyMiBhUUFhcXFhYVFAYjARs4UzEFWgY1LCo1NC8uSlFPXl4mT2AKWgYwKSYzLygrSllRYWIII0AsHSIrJCMpBwwOSUZKUUo/Gh8mJiIgBwwOTEhMVwAAAQA3AAACCALBABIAACEiJjURIzUzNTMVMxUjERQzMxUBaEdPm5ta3Nw8lkxFAUNSm5tS/r0/UgABAFr/9gH+AiYAEQAABSImNREzERQWMzI2NREzERQGAStfclpANzhBWnQKcWEBXv6iPkVFPgFe/qJhcQABADcAAAIhAiYADAAAMwMzExYWFzY2NxMzA++4XHoLEgQFEgp3W7gCJv6OIT0RET0hAXL92gABACMAAAI1AiYAHgAAMwMzExYWFzY2NxMzExYWFzY2NxMzAyMDJiYnBgYHA3tYUDcDBwICCQM9Vj0DCQICCQM5TFxjOwQKAgIIBT4CJv56FjMRETMWAYb+ehYzEREzFgGG/doBfBw4EBA4HP6EAAEAMgAAAiYCJgAXAAAzEwMzFxYWFzY2NzczAxMjJyYmJwYGBwcyw7dqbQcNBAMNB25pt8JqdgcNBQQPCHcBGwELqgsaCAgaC6r+9P7mtAsdCQkdC7QAAQA3/0wCIQImAA0AABc3AzMTFhYXNjY3EzMBslHMZIAHDAQEDAZ4Yf7xtNYCBP6sES8QEC8RAVT9JgAAAQBBAPoCFwHHAB0AADc1NDYzMh4DMzI2NTUzFRQGIyIuAyMiBhUVQUg6JTQlHiAUFxhVRzslNCUeIBQWGf9GO0caJycaHBtGRjpIGicnGhwbRgD//wDZAQQBfwGqAgcACAAAAQ4AAQAAASICWAFyAAMAABE1IRUCWAEiUFAAAQC0APUBpAHlAAsAACUiJjU0NjMyFhUUBgEsNERENDVDQ/VENDVDQzU0RAAIAA//9gJJAjAAEwAnACsALwBDAFcAWwBfAAABNTI2NTQmIyIGFSM0NjMyFhUUBgEiJjU0NjMVIgYVFBYzMjY1MxQGJxEzESc1IRUVIiY1MxQWMzI2NTQmIzUyFhUUBgEiJjU0NjMyFhUjNCYjIgYVFBYzFTUhFQcRMxEB2hQYGBQTGEM9MTI9Pf5xMT09MRMYGBMUGEM9BkNvAV0xPUMYExQYGBQyPT3+cTE9PTEyPUMYFBMYGBMBXW5DAVNDGBQUFxcUMjw8MjI9/qM9MjI8QxcUFBgYFDI9bwFd/qMrQ0OaPTIUGBgUFBdDPDIyPQFdPTIyPDwyFBcXFBQYQ0ND7gFd/qP//wCTAAABwgLaAEcAPQJYAADAAEAA//8AtgMqAYgDtgAGAD4AAAABALYChQGIAxEAAwAAASczFwEpc2RuAoWMjAAAAQBVAAACKwImAAkAADM1MxEjNSERMxVVw6oBBLlSAYJS/ixSAAABAOUCiQFzAwkACwAAASImNTQ2MzIWFRQGASwhJiYhISYmAokiHR4jIx4dIgAAAQCWAAABxQLaAAUAACEDEzMDEwEdh4eoh4cBawFv/pP+kwAAAQC2AyoBiAO2AAMAAAEnMxcBKXNkbgMqjIwAAAEAAAACNgR1Sa+mXw889QADA+gAAAAA29KmmgAAAADb2tDy+Tn+1ASSA/wAAAAGAAIAAAAAAAAAAQAAA/z+1AAABLD5Of2PBJIAAQAAAAAAAAAAAAAAAAAAAD8CWABaAlgAAAJYAPYCWAC5AlgAcwJYAEECWAClAlgAjAJYANkCWABLAlgAWgJYAEgCWABQAlgAVQJYAFACWADZAlgAqgJYAFUCWABVAlgAMgJYAFgCWABkAlgAcwJYAFgCWABcAlgAXAJYADwCWAC2AlgAQQJYAFwCWABVAlgAVQJYAFUCWAA8AlgAWAJYAFwCWABVAlgAHgJYAEICWABcAlgAVQJYAFwCWABYAlgAbwJYAFoCWAA3AlgAWgJYADcCWAAjAlgAMgJYADcCWABBAlgA2QJYAAACWAC0AlgADwJYAJMCWAC2AAAAtgJYAFUAAADlAlgAlgAAALYAAAAaABoAKgBKAGkAfQCLAJgArgC9ANEA+gESAUYBlgG9Ad0B8AILAiwCWwJyAoECswLWAv0DCQMRA0kDfgOrA+AEFgQzBHEElASfBLkE8QUTBUMFeQWuBc8GEAYsBkoGZQacBscG5QcPBxgHJAc6B70HyAfQB94H8QgICBoIKAABAAAAPwG4AG4AtAAGAAEAAAAAAAAAAAAAAAAAAwACAAAAAQASAAMAAQQJAAEAHAAAAEoAZQB0AEIAcgBhAGkAbgBzACAATQBvAG4AbwAAAAMAAAAAAAD/ZQAyAAAAAQAAAAAAAAAAAAAAAAAAAAC4Af+FsASNAA==) format('truetype');font-weight:400;font-style:normal}
+@font-face{font-family:'JetBrains Mono';src:url(data:font/ttf;base64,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) format('truetype');font-weight:700;font-style:normal}
+@font-face{font-family:'JetBrains Mono';src:url(data:font/ttf;base64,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) format('truetype');font-weight:600;font-style:normal}
 .a{animation-duration:6.4s;animation-iteration-count:infinite;animation-fill-mode:both;animation-timing-function:cubic-bezier(.23,1,.32,1);animation-delay:var(--t0,0s)}
 @keyframes k1{0%,20.312%{visibility:visible}20.313%,100%{visibility:hidden}}
 .m1{animation-name:k1;animation-timing-function:steps(1)}
@@ -41,13 +44,13 @@ svg{--chrome:#11111B;--tabActive:#1E1E2E;--tabBorder:#45475A;--tabInactiveBorder
 ]]></style>
   <defs>
     <g id="u1" font-size="11" fill="var(--dim)">
-      <text x="20" y="153.57" font-size="10.5" fill="var(--muted)">Compact reference — Claude reads the file directly.</text>
-      <text x="22" y="181.74">~</text>
-      <text x="22" y="200.74">~</text>
-      <text x="22" y="219.74">~</text>
-      <text x="22" y="238.74">~</text>
-      <text x="22" y="257.74">~</text>
-      <text x="22" y="276.74">~</text>
+      <text x="20" y="153.78" font-size="10.5" fill="var(--muted)">Compact reference — Claude reads the file directly.</text>
+      <text x="22" y="181.96">~</text>
+      <text x="22" y="200.96">~</text>
+      <text x="22" y="219.96">~</text>
+      <text x="22" y="238.96">~</text>
+      <text x="22" y="257.96">~</text>
+      <text x="22" y="276.96">~</text>
     </g>
   </defs>
   <rect x="4" y="4" width="796" height="426" rx="14" fill="var(--blockBg)" stroke="var(--tabBorder)" stroke-width="1.5"/>
@@ -58,18 +61,18 @@ svg{--chrome:#11111B;--tabActive:#1E1E2E;--tabBorder:#45475A;--tabInactiveBorder
   <circle cx="38" cy="20" r="5" fill="#FFBD2E"/>
   <circle cx="54" cy="20" r="5" fill="#27C93F"/>
   <rect x="72" y="9" width="176" height="22" rx="11" fill="var(--surface)"/>
-  <text x="84" y="23.4" font-size="10" fill="var(--dim)">&gt;_</text>
-  <text x="102" y="23.57" font-size="10.5" fill="var(--muted)">fish ~/code/web</text>
+  <text x="84" y="23.6" font-size="10" fill="var(--dim)">&gt;_</text>
+  <text x="102" y="23.78" font-size="10.5" fill="var(--muted)">fish ~/code/web</text>
   <rect x="254" y="9" width="248" height="22" rx="11" fill="var(--surfaceHi)" stroke="var(--tabBorder)" stroke-width="0.75"/>
-  <text x="266" y="23.4" font-weight="700" font-size="10" fill="var(--fg)">&gt;_</text>
-  <text x="284" y="23.57" font-weight="600" font-size="10.5" fill="var(--fg)">nvim ~/code/app</text>
-  <text x="471.1" y="23.57" font-size="10.5" fill="var(--muted)">•••</text>
+  <text x="266" y="23.6" font-weight="700" font-size="10" fill="var(--fg)">&gt;_</text>
+  <text x="284" y="23.78" font-weight="600" font-size="10.5" fill="var(--fg)">nvim ~/code/app</text>
+  <text x="471.1" y="23.78" font-size="10.5" fill="var(--muted)">•••</text>
   <rect x="508" y="9" width="190" height="22" rx="11" fill="var(--surface)"/>
-  <text x="520" y="23.4" font-size="10" fill="var(--dim)">&gt;_</text>
-  <text x="538" y="23.57" font-size="10.5" fill="var(--muted)">fish ~/code/brief.nvim</text>
-  <text x="736.55" y="23.91" font-size="11.5" fill="var(--muted)">◉</text>
-  <text x="758.55" y="23.91" font-size="11.5" fill="var(--muted)">⌘</text>
-  <text x="778.1" y="24.42" font-size="13" fill="var(--muted)">+</text>
+  <text x="520" y="23.6" font-size="10" fill="var(--dim)">&gt;_</text>
+  <text x="538" y="23.78" font-size="10.5" fill="var(--muted)">fish ~/code/brief.nvim</text>
+  <text x="736.55" y="24.14" font-size="11.5" fill="var(--muted)">◉</text>
+  <text x="758.55" y="24.14" font-size="11.5" fill="var(--muted)">⌘</text>
+  <text x="778.1" y="24.68" font-size="13" fill="var(--muted)">+</text>
   <rect x="478" y="36" width="1" height="393" fill="var(--blockBorder)"/>
   <rect x="5" y="37" width="472" height="392" rx="4" fill="none" stroke="var(--cyan)" stroke-width="1.5"/>
   <rect x="492" y="50" width="18" height="12" rx="2" fill="var(--claude)"/>
@@ -78,66 +81,66 @@ svg{--chrome:#11111B;--tabActive:#1E1E2E;--tabBorder:#45475A;--tabInactiveBorder
   <rect x="494" y="62" width="3" height="3" fill="var(--claude)"/>
   <rect x="499" y="62" width="3" height="3" fill="var(--claude)"/>
   <rect x="505" y="62" width="3" height="3" fill="var(--claude)"/>
-  <text x="518" y="58.91" font-weight="700" font-size="11.5" fill="var(--fg)">Claude Code</text>
-  <text x="518" y="71.4" font-size="10" fill="var(--muted)">Opus · ~/code/app</text>
+  <text x="518" y="59.14" font-weight="700" font-size="11.5" fill="var(--fg)">Claude Code</text>
+  <text x="518" y="71.6" font-size="10" fill="var(--muted)">Opus · ~/code/app</text>
   <rect x="490" y="80" width="298" height="1" fill="var(--blockBorder)"/>
   <rect x="490" y="378" width="298" height="1" fill="var(--blockBorder)"/>
   <rect x="490" y="406" width="298" height="1" fill="var(--blockBorder)"/>
-  <text x="492" y="421.4" font-size="10" fill="var(--dim)">⏵⏵ accept edits on · shift+tab</text>
+  <text x="492" y="421.6" font-size="10" fill="var(--dim)">⏵⏵ accept edits on · shift+tab</text>
   <rect x="7" y="39" width="468" height="22" fill="var(--surfaceHi)"/>
   <rect x="7" y="61" width="468" height="1" fill="var(--blue)"/>
-  <text x="16" y="53.4" font-weight="600" font-size="10" fill="var(--blue)">brief (1 staged) — ge expand | &lt;leader&gt;S paste</text>
-  <text x="18" y="89.91" font-weight="600" font-size="11.5" fill="var(--fg)">Add rate-limiting middleware to these routes:</text>
+  <text x="16" y="53.6" font-weight="600" font-size="10" fill="var(--blue)">brief (1 staged) — ge expand | &lt;leader&gt;S paste</text>
+  <text x="18" y="90.14" font-weight="600" font-size="11.5" fill="var(--fg)">Add rate-limiting middleware to these routes:</text>
   <rect x="13" y="104" width="456" height="22" rx="4" fill="var(--surface)" stroke="var(--cyan)"/>
-  <text x="20" y="118.74" font-weight="600" font-size="11" fill="var(--cyan)">src/router.ts:18-45</text>
-  <text x="378" y="118.4" font-size="10" fill="var(--muted)" class="a m1">28 lines (ref)</text>
-  <text x="378" y="118.4" font-size="10" fill="var(--muted)" class="a m2">28 lines (ref)</text>
-  <text x="414" y="118.4" font-size="10" fill="var(--green)" class="a m3">expanded</text>
+  <text x="20" y="118.96" font-weight="600" font-size="11" fill="var(--cyan)">src/router.ts:18-45</text>
+  <text x="378" y="118.6" font-size="10" fill="var(--muted)" class="a m1">28 lines (ref)</text>
+  <text x="378" y="118.6" font-size="10" fill="var(--muted)" class="a m2">28 lines (ref)</text>
+  <text x="414" y="118.6" font-size="10" fill="var(--green)" class="a m3">expanded</text>
   <g class="a m5">
     <g class="a m4" font-size="10.5" fill="var(--fg)">
       <rect x="15" y="132" width="452" height="132" rx="6" fill="var(--chrome)" stroke="var(--blockBorder)"/>
-      <text x="24" y="151.57" fill="var(--muted)">```ts</text>
-      <text><tspan x="24" y="169.57" fill="var(--purple)">const </tspan><tspan x="61.8">api = </tspan><tspan x="99.6" fill="var(--blue)">Router</tspan><tspan x="137.4">();</tspan></text>
-      <text><tspan x="24" y="187.57">api.</tspan><tspan x="49.2" fill="var(--blue)">post</tspan><tspan x="74.4">(</tspan><tspan x="80.7" fill="var(--green)">'/login'</tspan><tspan x="131.1">, handleLogin);</tspan></text>
-      <text><tspan x="24" y="205.57">api.</tspan><tspan x="49.2" fill="var(--blue)">post</tspan><tspan x="74.4">(</tspan><tspan x="80.7" fill="var(--green)">'/refresh'</tspan><tspan x="143.7">, handleRefresh);</tspan></text>
-      <text><tspan x="24" y="223.57">api.</tspan><tspan x="49.2" fill="var(--blue)">get</tspan><tspan x="68.1">(</tspan><tspan x="74.4" fill="var(--green)">'/me'</tspan><tspan x="105.9">, requireAuth, getProfile);</tspan></text>
-      <text x="24" y="241.57" fill="var(--muted)">```</text>
+      <text x="24" y="151.78" fill="var(--muted)">```ts</text>
+      <text><tspan x="24" y="169.78" fill="var(--purple)">const </tspan><tspan x="61.8">api = </tspan><tspan x="99.6" fill="var(--blue)">Router</tspan><tspan x="137.4">();</tspan></text>
+      <text><tspan x="24" y="187.78">api.</tspan><tspan x="49.2" fill="var(--blue)">post</tspan><tspan x="74.4">(</tspan><tspan x="80.7" fill="var(--green)">'/login'</tspan><tspan x="131.1">, handleLogin);</tspan></text>
+      <text><tspan x="24" y="205.78">api.</tspan><tspan x="49.2" fill="var(--blue)">post</tspan><tspan x="74.4">(</tspan><tspan x="80.7" fill="var(--green)">'/refresh'</tspan><tspan x="143.7">, handleRefresh);</tspan></text>
+      <text><tspan x="24" y="223.78">api.</tspan><tspan x="49.2" fill="var(--blue)">get</tspan><tspan x="68.1">(</tspan><tspan x="74.4" fill="var(--green)">'/me'</tspan><tspan x="105.9">, requireAuth, getProfile);</tspan></text>
+      <text x="24" y="241.78" fill="var(--muted)">```</text>
     </g>
   </g>
   <use class="a m1" href="#u1"/>
   <use class="a m2" href="#u1"/>
   <rect x="7" y="394" width="468" height="18" fill="var(--surface)"/>
   <rect x="7" y="394" width="57.2" height="18" fill="var(--green)"/>
-  <text x="17.6" y="406.4" font-weight="700" font-size="10" fill="var(--modeFg)">NORMAL</text>
-  <text x="73.2" y="406.4" font-size="10" fill="var(--muted)">main</text>
-  <text x="109.2" y="406.4" font-weight="600" font-size="10" fill="var(--fg)">brief://composer</text>
-  <text x="376" y="406.4" font-weight="600" font-size="10" fill="var(--cyan)">brief:1 @claude</text>
-  <text x="492" y="395.74" font-size="11" fill="var(--muted)" class="a m6">❯</text>
+  <text x="17.6" y="406.6" font-weight="700" font-size="10" fill="var(--modeFg)">NORMAL</text>
+  <text x="73.2" y="406.6" font-size="10" fill="var(--muted)">main</text>
+  <text x="109.2" y="406.6" font-weight="600" font-size="10" fill="var(--fg)">brief://composer</text>
+  <text x="376" y="406.6" font-weight="600" font-size="10" fill="var(--cyan)">brief:1 @claude</text>
+  <text x="492" y="395.96" font-size="11" fill="var(--muted)" class="a m6">❯</text>
   <circle r="5" fill="var(--amber)" class="a m7"/>
   <g class="a m10">
     <animateTransform attributeName="transform" type="scale" values="1;0;1" keyTimes="0;0.07813;0.67501" calcMode="discrete" dur="6.4s" repeatCount="indefinite"/>
     <g class="a m9" font-size="10.5" fill="var(--muted)">
       <rect x="490" y="302" width="298" height="72" rx="6" fill="var(--claudePromptBg)" stroke="var(--amber)" stroke-width="1.5"/>
-      <text x="498" y="323.57" fill="var(--fg)">❯ Add rate-limiting</text>
-      <text x="498" y="339.57" xml:space="preserve" fill="var(--fg)">  middleware to routes:</text>
-      <text x="498" y="357.57" xml:space="preserve" fill="var(--cyan)">  src/router.ts:18-45</text>
+      <text x="498" y="323.78" fill="var(--fg)">❯ Add rate-limiting</text>
+      <text x="498" y="339.78" xml:space="preserve" fill="var(--fg)">  middleware to routes:</text>
+      <text x="498" y="357.78" xml:space="preserve" fill="var(--cyan)">  src/router.ts:18-45</text>
       <rect x="640" y="348" width="6" height="12" fill="var(--amber)" class="a m8"/>
-      <text x="492" y="129.57" font-weight="600" fill="var(--amber)">Pasted (no Enter)</text>
-      <text x="492" y="147.4" font-size="10">Edit or add follow-ups</text>
-      <text x="492" y="163.4" font-size="10">before pressing Enter</text>
-      <text x="492" y="179.4" font-size="10">in Claude Code.</text>
+      <text x="492" y="129.78" font-weight="600" fill="var(--amber)">Pasted (no Enter)</text>
+      <text x="492" y="147.6" font-size="10">Edit or add follow-ups</text>
+      <text x="492" y="163.6" font-size="10">before pressing Enter</text>
+      <text x="492" y="179.6" font-size="10">in Claude Code.</text>
     </g>
   </g>
   <g transform="translate(241 376)" style="transform-origin:241px 376px" class="a m11">
     <rect x="-52" y="-12" width="104" height="24" rx="6" fill="var(--keyBg)" stroke="var(--keyBorder)" stroke-width="1.5"/>
-    <text x="-33" y="3.74" font-weight="700" font-size="11" xml:space="preserve" fill="var(--blue)">ge  expand</text>
+    <text x="-33" y="3.96" font-weight="700" font-size="11" xml:space="preserve" fill="var(--blue)">ge  expand</text>
   </g>
   <g transform="translate(241 376)" style="transform-origin:241px 376px" class="a m12">
     <rect x="-59.8" y="-12" width="119.6" height="24" rx="6" fill="var(--keyBg)" stroke="var(--keyBorder)" stroke-width="1.5"/>
-    <text x="-39.6" y="3.74" font-weight="700" font-size="11" xml:space="preserve" fill="var(--blue)">ge  collapse</text>
+    <text x="-39.6" y="3.96" font-weight="700" font-size="11" xml:space="preserve" fill="var(--blue)">ge  collapse</text>
   </g>
   <g transform="translate(241 376)" style="transform-origin:241px 376px" class="a m13">
     <rect x="-94.9" y="-12" width="189.8" height="24" rx="6" fill="var(--keyBg)" stroke="var(--keyBorder)" stroke-width="1.5"/>
-    <text x="-69.3" y="3.74" font-weight="700" font-size="11" xml:space="preserve" fill="var(--blue)">&lt;leader&gt;S  paste only</text>
+    <text x="-69.3" y="3.96" font-weight="700" font-size="11" xml:space="preserve" fill="var(--blue)">&lt;leader&gt;S  paste only</text>
   </g>
 </svg>
