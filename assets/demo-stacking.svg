@@ -6,125 +6,140 @@ svg{--canvas:#090A0E}
 @media (prefers-color-scheme:light){svg{--canvas:#EEF1F6}}
 
 .a{animation-duration:8.2s;animation-iteration-count:infinite;animation-fill-mode:both;animation-timing-function:cubic-bezier(.23,1,.32,1);animation-delay:var(--t0,0s)}
-@keyframes k1{0%,4.268%{opacity:0}6.463%,100%{opacity:1}}
-.m1{animation-name:k1}
-@keyframes k2{0%,4.268%{opacity:0}6.098%,100%{opacity:1}}
-.m2{animation-name:k2}
-@keyframes k3{0%,17.073%{opacity:1}17.683%,100%{opacity:0}}
-.m3{animation-name:k3}
-@keyframes k4{0%,31.707%,39.024%,40.244%,53.659%,76.829%,100%{opacity:0}35.366%,43.902%,50%,57.317%,73.171%{opacity:1}}
-.m4{animation-name:k4}
-@keyframes k5{0%,18.293%,40.854%,53.659%,77.439%,100%{opacity:1}18.902%,40.244%,54.268%,76.829%{opacity:0}}
-.m5{animation-name:k5}
-@keyframes k6{0%{visibility:hidden}20.59%,100%{visibility:visible}}
+@keyframes k1{0%,4.268%{opacity:0}4.269%,100%{opacity:1}}
+.m1{animation-name:k1;animation-timing-function:steps(1)}
+@keyframes k2{0%,4.268%{opacity:1}4.269%,100%{opacity:0}}
+.m2{animation-name:k2;animation-timing-function:steps(1)}
+@keyframes k3{0%,17.073%{visibility:visible}17.074%,100%{visibility:hidden}}
+.m3{animation-name:k3;animation-timing-function:steps(1)}
+@keyframes k4{0%,33.537%,76.83%,100%{opacity:0}33.538%,76.829%{opacity:1}}
+.m4{animation-name:k4;animation-timing-function:steps(1)}
+@keyframes k5{0%,40.244%,53.66%,100%{opacity:0}40.245%,53.659%{opacity:1}}
+.m5{animation-name:k5;animation-timing-function:steps(1)}
+@keyframes k6{0%,76.829%{opacity:0}76.83%,100%{opacity:1}}
 .m6{animation-name:k6;animation-timing-function:steps(1)}
-@keyframes k7{0%{visibility:hidden}21.057%,100%{visibility:visible}}
-.m7{animation-name:k7;animation-timing-function:steps(1)}
-@keyframes k8{0%{visibility:hidden}21.524%,100%{visibility:visible}}
-.m8{animation-name:k8;animation-timing-function:steps(1)}
-@keyframes k9{0%{visibility:hidden}21.992%,100%{visibility:visible}}
-.m9{animation-name:k9;animation-timing-function:steps(1)}
-@keyframes k10{0%{visibility:hidden}22.459%,100%{visibility:visible}}
-.m10{animation-name:k10;animation-timing-function:steps(1)}
-@keyframes k11{0%{visibility:hidden}22.926%,100%{visibility:visible}}
-.m11{animation-name:k11;animation-timing-function:steps(1)}
-@keyframes k12{0%{visibility:hidden}23.395%,100%{visibility:visible}}
-.m12{animation-name:k12;animation-timing-function:steps(1)}
-@keyframes k13{0%{visibility:hidden}23.862%,100%{visibility:visible}}
-.m13{animation-name:k13;animation-timing-function:steps(1)}
-@keyframes k14{0%{visibility:hidden}24.329%,100%{visibility:visible}}
-.m14{animation-name:k14;animation-timing-function:steps(1)}
-@keyframes k15{0%{visibility:hidden}24.797%,100%{visibility:visible}}
-.m15{animation-name:k15;animation-timing-function:steps(1)}
-@keyframes k16{0%{visibility:hidden}25.264%,100%{visibility:visible}}
-.m16{animation-name:k16;animation-timing-function:steps(1)}
-@keyframes k17{0%{visibility:hidden}25.731%,100%{visibility:visible}}
-.m17{animation-name:k17;animation-timing-function:steps(1)}
-@keyframes k18{0%{visibility:hidden}26.2%,100%{visibility:visible}}
-.m18{animation-name:k18;animation-timing-function:steps(1)}
-@keyframes k19{0%{visibility:hidden}26.667%,100%{visibility:visible}}
-.m19{animation-name:k19;animation-timing-function:steps(1)}
-@keyframes k20{0%{visibility:hidden}27.134%,100%{visibility:visible}}
-.m20{animation-name:k20;animation-timing-function:steps(1)}
-@keyframes k21{0%{visibility:hidden}27.602%,100%{visibility:visible}}
-.m21{animation-name:k21;animation-timing-function:steps(1)}
-@keyframes k22{0%{visibility:hidden}28.069%,100%{visibility:visible}}
-.m22{animation-name:k22;animation-timing-function:steps(1)}
-@keyframes k23{0%{visibility:hidden}28.536%,100%{visibility:visible}}
-.m23{animation-name:k23;animation-timing-function:steps(1)}
-@keyframes k24{0%{visibility:hidden}29.004%,100%{visibility:visible}}
-.m24{animation-name:k24;animation-timing-function:steps(1)}
-@keyframes k25{0%{visibility:hidden}29.471%,100%{visibility:visible}}
-.m25{animation-name:k25;animation-timing-function:steps(1)}
-@keyframes k26{0%{visibility:hidden}29.939%,100%{visibility:visible}}
-.m26{animation-name:k26;animation-timing-function:steps(1)}
-@keyframes k27{0%{visibility:hidden}30.407%,100%{visibility:visible}}
-.m27{animation-name:k27;animation-timing-function:steps(1)}
-@keyframes k28{0%{visibility:hidden}30.874%,100%{visibility:visible}}
-.m28{animation-name:k28;animation-timing-function:steps(1)}
-@keyframes k29{0%{visibility:hidden}31.341%,100%{visibility:visible}}
-.m29{animation-name:k29;animation-timing-function:steps(1)}
-@keyframes k30{0%{visibility:hidden}31.809%,100%{visibility:visible}}
-.m30{animation-name:k30;animation-timing-function:steps(1)}
-@keyframes k31{0%{visibility:hidden}32.276%,100%{visibility:visible}}
-.m31{animation-name:k31;animation-timing-function:steps(1)}
-@keyframes k32{0%{visibility:hidden}32.743%,100%{visibility:visible}}
-.m32{animation-name:k32;animation-timing-function:steps(1)}
-@keyframes k33{0%{visibility:hidden}33.212%,100%{visibility:visible}}
-.m33{animation-name:k33;animation-timing-function:steps(1)}
-@keyframes k34{0%{visibility:hidden}33.679%,100%{visibility:visible}}
-.m34{animation-name:k34;animation-timing-function:steps(1)}
-@keyframes k35{0%{visibility:hidden}34.146%,100%{visibility:visible}}
-.m35{animation-name:k35;animation-timing-function:steps(1)}
-@keyframes k36{0%,12.195%,20.59%,46.341%,58.536%,70.731%,82.926%,95.121%,100%{visibility:visible}6.097%,18.292%,40.243%,52.439%,64.634%,76.829%,89.024%{visibility:hidden}}
-@keyframes k37{0%,20.589%{translate:37.8px 0}20.59%{translate:44.1px 0}21.524%,21.992%{translate:56.7px 0}21.993%{translate:63px 0}22.927%,23.394%{translate:75.6px 0}23.395%{translate:81.9px 0}24.329%,24.797%{translate:94.5px 0}24.798%{translate:100.8px 0}25.732%,26.199%{translate:113.4px 0}26.2%{translate:119.7px 0}27.134%,27.601%{translate:132.3px 0}27.602%{translate:138.6px 0}28.537%,29.004%{translate:151.2px 0}29.005%{translate:157.5px 0}29.939%,30.406%{translate:170.1px 0}30.407%{translate:176.4px 0}31.341%,31.809%{translate:189px 0}31.81%{translate:195.3px 0}32.744%,33.211%{translate:207.9px 0}33.212%{translate:214.2px 0}34.146%,100%{translate:226.8px 0}}
-.m36{animation-name:k36,k37;animation-timing-function:steps(1),steps(2)}
-@keyframes k38{0%,18.902%,34.756%,100%{opacity:0}22.561%,31.098%{opacity:1}}
-@keyframes k39{0%,18.902%{translate:0 6px}20.854%,100%{translate:0 0}}
-.m37{animation-name:k38,k39}
-@keyframes k40{0%,18.902%{opacity:0}20.854%,100%{opacity:1}}
-.m38{animation-name:k40}
-@keyframes k41{0%,17.073%,40.244%,53.659%,76.829%,100%{opacity:0}20.732%,36.585%,43.902%,50%,57.317%,73.171%,80.488%,96.341%{opacity:1}}
+@keyframes k7{0%,20.589%{opacity:0}20.59%,100%{opacity:1}}
+.m7{animation-name:k7}
+@keyframes k8{0%,21.056%{opacity:0}21.057%,100%{opacity:1}}
+.m8{animation-name:k8}
+@keyframes k9{0%,21.523%{opacity:0}21.524%,100%{opacity:1}}
+.m9{animation-name:k9}
+@keyframes k10{0%,21.992%{opacity:0}21.993%,100%{opacity:1}}
+.m10{animation-name:k10}
+@keyframes k11{0%,22.459%{opacity:0}22.46%,100%{opacity:1}}
+.m11{animation-name:k11}
+@keyframes k12{0%,22.926%{opacity:0}22.927%,100%{opacity:1}}
+.m12{animation-name:k12}
+@keyframes k13{0%,23.394%{opacity:0}23.395%,100%{opacity:1}}
+.m13{animation-name:k13}
+@keyframes k14{0%,23.861%{opacity:0}23.862%,100%{opacity:1}}
+.m14{animation-name:k14}
+@keyframes k15{0%,24.328%{opacity:0}24.329%,100%{opacity:1}}
+.m15{animation-name:k15}
+@keyframes k16{0%,24.797%{opacity:0}24.798%,100%{opacity:1}}
+.m16{animation-name:k16}
+@keyframes k17{0%,25.264%{opacity:0}25.265%,100%{opacity:1}}
+.m17{animation-name:k17}
+@keyframes k18{0%,25.731%{opacity:0}25.732%,100%{opacity:1}}
+.m18{animation-name:k18}
+@keyframes k19{0%,26.199%{opacity:0}26.2%,100%{opacity:1}}
+.m19{animation-name:k19}
+@keyframes k20{0%,26.666%{opacity:0}26.667%,100%{opacity:1}}
+.m20{animation-name:k20}
+@keyframes k21{0%,27.133%{opacity:0}27.134%,100%{opacity:1}}
+.m21{animation-name:k21}
+@keyframes k22{0%,27.601%{opacity:0}27.602%,100%{opacity:1}}
+.m22{animation-name:k22}
+@keyframes k23{0%,28.069%{opacity:0}28.07%,100%{opacity:1}}
+.m23{animation-name:k23}
+@keyframes k24{0%,28.536%{opacity:0}28.537%,100%{opacity:1}}
+.m24{animation-name:k24}
+@keyframes k25{0%,29.004%{opacity:0}29.005%,100%{opacity:1}}
+.m25{animation-name:k25}
+@keyframes k26{0%,29.471%{opacity:0}29.472%,100%{opacity:1}}
+.m26{animation-name:k26}
+@keyframes k27{0%,29.938%{opacity:0}29.939%,100%{opacity:1}}
+.m27{animation-name:k27}
+@keyframes k28{0%,30.406%{opacity:0}30.407%,100%{opacity:1}}
+.m28{animation-name:k28}
+@keyframes k29{0%,30.873%{opacity:0}30.874%,100%{opacity:1}}
+.m29{animation-name:k29}
+@keyframes k30{0%,31.34%{opacity:0}31.341%,100%{opacity:1}}
+.m30{animation-name:k30}
+@keyframes k31{0%,31.809%{opacity:0}31.81%,100%{opacity:1}}
+.m31{animation-name:k31}
+@keyframes k32{0%,32.276%{opacity:0}32.277%,100%{opacity:1}}
+.m32{animation-name:k32}
+@keyframes k33{0%,32.743%{opacity:0}32.744%,100%{opacity:1}}
+.m33{animation-name:k33}
+@keyframes k34{0%,33.211%{opacity:0}33.212%,100%{opacity:1}}
+.m34{animation-name:k34}
+@keyframes k35{0%,33.678%{opacity:0}33.679%,100%{opacity:1}}
+.m35{animation-name:k35}
+@keyframes k36{0%,34.145%{opacity:0}34.146%,100%{opacity:1}}
+.m36{animation-name:k36}
+@keyframes k37{0%,12.195%,20.59%,46.341%,58.537%,70.732%,82.927%,95.122%,100%{opacity:1}6.098%,18.293%,40.244%,52.439%,64.634%,76.829%,89.024%{opacity:0}}
+@keyframes k38{0%,20.589%{translate:37.8px 0}20.59%{translate:44.1px 0}21.524%,21.992%{translate:56.7px 0}21.993%{translate:63px 0}22.927%,23.394%{translate:75.6px 0}23.395%{translate:81.9px 0}24.329%,24.797%{translate:94.5px 0}24.798%{translate:100.8px 0}25.732%,26.199%{translate:113.4px 0}26.2%{translate:119.7px 0}27.134%,27.601%{translate:132.3px 0}27.602%{translate:138.6px 0}28.537%,29.004%{translate:151.2px 0}29.005%{translate:157.5px 0}29.939%,30.406%{translate:170.1px 0}30.407%{translate:176.4px 0}31.341%,31.809%{translate:189px 0}31.81%{translate:195.3px 0}32.744%,33.211%{translate:207.9px 0}33.212%{translate:214.2px 0}34.146%,100%{translate:226.8px 0}}
+.m37{animation-name:k37,k38;animation-timing-function:steps(1),steps(2)}
+@keyframes k39{0%,18.902%,34.757%,100%{opacity:0}18.903%,34.756%{opacity:1}}
+@keyframes k40{0%,18.902%{translate:0 6px}20.854%,100%{translate:0 0}}
+.m38{animation-name:k39,k40;animation-timing-function:steps(1),cubic-bezier(.23,1,.32,1)}
+@keyframes k41{0%,18.902%{opacity:0}20.854%,100%{opacity:1}}
 .m39{animation-name:k41}
-@keyframes k42{0%,53.659%,76.829%,100%{opacity:0}57.317%,73.171%{opacity:1}}
-@keyframes k43{0%,53.659%{translate:0 24px}56.341%,100%{translate:0 0}}
-.m40{animation-name:k42,k43}
-@keyframes k44{0%,53.659%{opacity:0}56.341%,100%{opacity:1}}
-.m41{animation-name:k44}
-@keyframes k45{0%,17.073%,40.244%,100%{opacity:0}20.732%,36.585%{opacity:1}}
+@keyframes k42{0%,17.073%{visibility:hidden}17.074%,100%{visibility:visible}}
+.m40{animation-name:k42;animation-timing-function:steps(1)}
+@keyframes k43{0%,53.658%,76.83%,100%{visibility:hidden}53.659%,76.829%{visibility:visible}}
+@keyframes k44{0%,53.659%{translate:0 24px}56.341%,100%{translate:0 0}}
+.m41{animation-name:k43,k44;animation-timing-function:steps(1),cubic-bezier(.23,1,.32,1)}
+@keyframes k45{0%,53.659%{opacity:0}56.341%,100%{opacity:1}}
 .m42{animation-name:k45}
-@keyframes k46{0%,40.244%,53.659%,100%{opacity:0}43.902%,50%{opacity:1}}
-.m43{animation-name:k46}
-.m44{animation-name:k42}
-@keyframes k47{0%,76.829%,100%{opacity:0}80.488%,96.341%{opacity:1}}
-.m45{animation-name:k47}
-@keyframes k48{0%,17.073%,40.244%,53.659%,76.829%,100%{opacity:0}3.659%,13.415%,20.732%,36.585%,43.902%,50%,57.317%,73.171%{opacity:1}}
-.m46{animation-name:k48}
-@keyframes k49{0%,77.439%,82.317%,100%{opacity:0}79.878%{opacity:1}}
-@keyframes k50{0%,77.439%{translate:482px 244px}82.317%,100%{translate:512px 126px}}
-.m47{animation-name:k49,k50;animation-timing-function:cubic-bezier(.23,1,.32,1),cubic-bezier(.77,0,.175,1)}
-@keyframes k51{0%,81.951%,98.78%,100%{opacity:0}85.61%,95.122%{opacity:1}}
-@keyframes k52{0%,81.951%{translate:0 8px}85%,100%{translate:0 0}}
-.m48{animation-name:k51,k52}
-@keyframes k53{0%,81.951%{opacity:0}85%,100%{opacity:1}}
-.m49{animation-name:k53}
-@keyframes k54{0%,2.195%{scale:0.88}3.902%,100%{scale:1}}
-@keyframes k55{0%,12.561%,100%{opacity:0}2.195%{opacity:0;animation-timing-function:cubic-bezier(.34,1.56,.64,1)}3.902%,10.61%{opacity:1}}
-.m50{animation-name:k54,k55;animation-timing-function:cubic-bezier(.34,1.56,.64,1),cubic-bezier(.23,1,.32,1)}
-@keyframes k56{0%,17.073%{scale:0.88}18.78%,100%{scale:1}}
-@keyframes k57{0%,25.854%,100%{opacity:0}17.073%{opacity:0;animation-timing-function:cubic-bezier(.34,1.56,.64,1)}18.78%,23.902%{opacity:1}}
-.m51{animation-name:k56,k57;animation-timing-function:cubic-bezier(.34,1.56,.64,1),cubic-bezier(.23,1,.32,1)}
-@keyframes k58{0%,41.22%{scale:0.88}42.927%,100%{scale:1}}
-@keyframes k59{0%,51.22%,100%{opacity:0}41.22%{opacity:0;animation-timing-function:cubic-bezier(.34,1.56,.64,1)}42.927%,49.268%{opacity:1}}
-.m52{animation-name:k58,k59;animation-timing-function:cubic-bezier(.34,1.56,.64,1),cubic-bezier(.23,1,.32,1)}
-@keyframes k60{0%,53.659%{scale:0.88}55.366%,100%{scale:1}}
-@keyframes k61{0%,63.659%,100%{opacity:0}53.659%{opacity:0;animation-timing-function:cubic-bezier(.34,1.56,.64,1)}55.366%,61.707%{opacity:1}}
-.m53{animation-name:k60,k61;animation-timing-function:cubic-bezier(.34,1.56,.64,1),cubic-bezier(.23,1,.32,1)}
-@keyframes k62{0%,76.829%{scale:0.88}78.537%,100%{scale:1}}
-@keyframes k63{0%,85.61%,100%{opacity:0}76.829%{opacity:0;animation-timing-function:cubic-bezier(.34,1.56,.64,1)}78.537%,83.659%{opacity:1}}
-.m54{animation-name:k62,k63;animation-timing-function:cubic-bezier(.34,1.56,.64,1),cubic-bezier(.23,1,.32,1)}
+@keyframes k46{0%,17.073%,33.537%,100%{visibility:hidden}17.074%,33.536%{visibility:visible}}
+.m43{animation-name:k46;animation-timing-function:steps(1)}
+@keyframes k47{0%,33.536%,40.244%,100%{visibility:hidden}33.537%,40.243%{visibility:visible}}
+.m44{animation-name:k47;animation-timing-function:steps(1)}
+@keyframes k48{0%,40.243%,53.659%,100%{visibility:hidden}40.244%,53.658%{visibility:visible}}
+.m45{animation-name:k48;animation-timing-function:steps(1)}
+.m46{animation-name:k43;animation-timing-function:steps(1)}
+@keyframes k49{0%,76.829%{visibility:hidden}76.83%,100%{visibility:visible}}
+.m47{animation-name:k49;animation-timing-function:steps(1)}
+@keyframes k50{0%,81.951%{visibility:visible}81.952%,100%{visibility:hidden}}
+.m48{animation-name:k50;animation-timing-function:steps(1)}
+@keyframes k51{0%,77.439%,81.952%,100%{visibility:hidden}77.44%,81.951%{visibility:visible}}
+@keyframes k52{0%,77.439%{translate:482px 244px}81.951%,100%{translate:512px 126px}}
+.m49{animation-name:k51,k52;animation-timing-function:steps(1),cubic-bezier(.77,0,.175,1)}
+@keyframes k53{0%,81.951%{visibility:hidden}81.952%,100%{visibility:visible}}
+@keyframes k54{0%,81.951%{translate:0 8px}84.634%,100%{translate:0 0}}
+.m50{animation-name:k53,k54;animation-timing-function:steps(1),cubic-bezier(.23,1,.32,1)}
+@keyframes k55{0%,81.951%{opacity:0}84.634%,100%{opacity:1}}
+.m51{animation-name:k55}
+@keyframes k56{0%,2.195%{scale:0.88}3.902%,100%{scale:1}}
+@keyframes k57{0%,12.561%,100%{opacity:0}2.195%{opacity:0;animation-timing-function:cubic-bezier(.34,1.56,.64,1)}3.902%,10.61%{opacity:1}}
+.m52{animation-name:k56,k57;animation-timing-function:cubic-bezier(.34,1.56,.64,1),cubic-bezier(.23,1,.32,1)}
+@keyframes k58{0%,17.073%{scale:0.88}18.78%,100%{scale:1}}
+@keyframes k59{0%,25.854%,100%{opacity:0}17.073%{opacity:0;animation-timing-function:cubic-bezier(.34,1.56,.64,1)}18.78%,23.902%{opacity:1}}
+.m53{animation-name:k58,k59;animation-timing-function:cubic-bezier(.34,1.56,.64,1),cubic-bezier(.23,1,.32,1)}
+@keyframes k60{0%,41.22%{scale:0.88}42.927%,100%{scale:1}}
+@keyframes k61{0%,51.22%,100%{opacity:0}41.22%{opacity:0;animation-timing-function:cubic-bezier(.34,1.56,.64,1)}42.927%,49.268%{opacity:1}}
+.m54{animation-name:k60,k61;animation-timing-function:cubic-bezier(.34,1.56,.64,1),cubic-bezier(.23,1,.32,1)}
+@keyframes k62{0%,53.659%{scale:0.88}55.366%,100%{scale:1}}
+@keyframes k63{0%,63.659%,100%{opacity:0}53.659%{opacity:0;animation-timing-function:cubic-bezier(.34,1.56,.64,1)}55.366%,61.707%{opacity:1}}
+.m55{animation-name:k62,k63;animation-timing-function:cubic-bezier(.34,1.56,.64,1),cubic-bezier(.23,1,.32,1)}
+@keyframes k64{0%,76.829%{scale:0.88}78.537%,100%{scale:1}}
+@keyframes k65{0%,85.61%,100%{opacity:0}76.829%{opacity:0;animation-timing-function:cubic-bezier(.34,1.56,.64,1)}78.537%,83.659%{opacity:1}}
+.m56{animation-name:k64,k65;animation-timing-function:cubic-bezier(.34,1.56,.64,1),cubic-bezier(.23,1,.32,1)}
 @media (prefers-reduced-motion:reduce){.a{animation-delay:-6.29s!important;animation-play-state:paused!important}}
 ]]></style>
+  <defs>
+    <g id="u1" font-size="11" fill="#768099">
+      <text x="38" y="190.74">~</text>
+      <text x="38" y="209.74">~</text>
+      <text x="38" y="228.74">~</text>
+      <text x="38" y="247.74">~</text>
+      <text x="38" y="266.74">~</text>
+      <text x="38" y="285.74">~</text>
+      <text x="38" y="304.74">~</text>
+    </g>
+  </defs>
   <rect width="820" height="450" fill="var(--canvas)"/>
   <rect x="14" y="14" width="792" height="422" fill="#14151B" stroke="#2D3040" stroke-width="1.5"/>
   <circle cx="32" cy="31" r="5" fill="#FF5F56"/>
@@ -151,7 +166,7 @@ svg{--canvas:#090A0E}
   <rect x="506" y="406" width="282" height="1" fill="#242736"/>
   <text x="508" y="421.4" font-size="10" fill="#768099">⏵⏵ accept edits on · shift+tab</text>
   <g class="a m3" font-size="11" fill="#768099">
-    <animateTransform attributeName="transform" type="scale" values="1;0;1" keyTimes="0;0.2378;0.93902" calcMode="discrete" dur="8.2s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="scale" values="1;0;1" keyTimes="0;0.23172;0.93902" calcMode="discrete" dur="8.2s" repeatCount="indefinite"/>
     <rect x="21" y="55" width="466" height="22" fill="#14151B"/>
     <rect x="21" y="77" width="466" height="1" fill="#242736"/>
     <rect x="22" y="56" width="76" height="21" fill="#111218"/>
@@ -177,12 +192,14 @@ svg{--canvas:#090A0E}
     <text x="38" y="266.74">~</text>
     <text x="38" y="285.74">~</text>
     <text x="38" y="304.74">~</text>
-    <rect x="21" y="394" width="466" height="18" fill="#1A1C26"/>
-    <rect x="21" y="394" width="57.2" height="18" fill="#9ECE6A"/>
-    <text x="31.6" y="406.4" font-weight="700" font-size="10" fill="#111218">NORMAL</text>
-    <text x="87.2" y="406.4" font-size="10" fill="#8C95AB">main</text>
-    <text x="123.2" y="406.4" font-weight="600" font-size="10" fill="#E4E8F2">auth.ts</text>
-    <g class="a m2" font-size="10" fill="#8C95AB">
+    <g class="a m2" font-size="10">
+      <rect x="21" y="394" width="466" height="18" fill="#1A1C26"/>
+      <rect x="21" y="394" width="57.2" height="18" fill="#9ECE6A"/>
+      <text x="31.6" y="406.4" font-weight="700" fill="#111218">NORMAL</text>
+      <text x="87.2" y="406.4" fill="#8C95AB">main</text>
+      <text x="123.2" y="406.4" font-weight="600" fill="#E4E8F2">auth.ts</text>
+    </g>
+    <g class="a m1" font-size="10" fill="#8C95AB">
       <rect x="21" y="394" width="466" height="18" fill="#1A1C26"/>
       <rect x="21" y="394" width="57.2" height="18" fill="#9ECE6A"/>
       <text x="31.6" y="406.4" font-weight="700" fill="#111218">NORMAL</text>
@@ -192,7 +209,7 @@ svg{--canvas:#090A0E}
       <text x="30" y="424.4">brief.nvim: staged auth.ts:1-3 (1 total)</text>
     </g>
   </g>
-  <g class="a m39" font-size="11" fill="#768099">
+  <g class="a m40">
     <rect x="21" y="55" width="466" height="22" fill="#14151B"/>
     <rect x="21" y="77" width="466" height="1" fill="#242736"/>
     <rect x="22" y="56" width="76" height="21" fill="#14151B"/>
@@ -202,39 +219,32 @@ svg{--canvas:#090A0E}
     <text x="117.85" y="69.57" font-weight="600" font-size="10.5" fill="#E4E8F2">middleware.ts</text>
     <rect x="26" y="102" width="3" height="38" fill="#7AA2F7" class="a m4"/>
     <text x="386" y="114.4" font-size="10" fill="#7DCFFF" class="a m4">[brief #2: 401]</text>
-    <text x="41.4" y="95.74">1</text>
-    <text fill="#BB9AF7"><tspan x="58" y="95.74">export function </tspan><tspan x="163.6" fill="#7AA2F7">requireAuth</tspan><tspan x="236.2" fill="#E4E8F2">(req, res) {</tspan></text>
-    <text x="41.4" y="114.74">2</text>
-    <text xml:space="preserve" fill="#BB9AF7"><tspan x="58" y="114.74">  const </tspan><tspan x="110.8" fill="#E4E8F2">u = verifySession(req.tok);</tspan></text>
-    <text x="41.4" y="133.74">3</text>
-    <text xml:space="preserve" fill="#E4E8F2"><tspan x="58" y="133.74" fill="#BB9AF7">  if </tspan><tspan x="91">(!u) </tspan><tspan x="124" fill="#BB9AF7">throw new </tspan><tspan x="190">Error(</tspan><tspan x="229.6" fill="#9ECE6A">'unauth'</tspan><tspan x="282.4">);</tspan></text>
-    <text x="41.4" y="152.74">4</text>
-    <text xml:space="preserve" fill="#E4E8F2"><tspan x="58" y="152.74">  req.userId = </tspan><tspan x="157" fill="#F7768E">u.uid</tspan><tspan x="190">;</tspan></text>
+    <text x="41.4" y="95.74" font-size="11" fill="#768099">1</text>
+    <text font-size="11" fill="#BB9AF7"><tspan x="58" y="95.74">export function </tspan><tspan x="163.6" fill="#7AA2F7">requireAuth</tspan><tspan x="236.2" fill="#E4E8F2">(req, res) {</tspan></text>
+    <text x="41.4" y="114.74" font-size="11" fill="#768099">2</text>
+    <text font-size="11" xml:space="preserve" fill="#BB9AF7"><tspan x="58" y="114.74">  const </tspan><tspan x="110.8" fill="#E4E8F2">u = verifySession(req.tok);</tspan></text>
+    <text x="41.4" y="133.74" font-size="11" fill="#768099">3</text>
+    <text font-size="11" xml:space="preserve" fill="#E4E8F2"><tspan x="58" y="133.74" fill="#BB9AF7">  if </tspan><tspan x="91">(!u) </tspan><tspan x="124" fill="#BB9AF7">throw new </tspan><tspan x="190">Error(</tspan><tspan x="229.6" fill="#9ECE6A">'unauth'</tspan><tspan x="282.4">);</tspan></text>
+    <text x="41.4" y="152.74" font-size="11" fill="#768099">4</text>
+    <text font-size="11" xml:space="preserve" fill="#E4E8F2"><tspan x="58" y="152.74">  req.userId = </tspan><tspan x="157" fill="#F7768E">u.uid</tspan><tspan x="190">;</tspan></text>
     <text x="332" y="152.4" font-size="10" fill="#F7768E">● Property 'uid' missing</text>
-    <text x="41.4" y="171.74">5</text>
-    <text x="58" y="171.74" fill="#E4E8F2">}</text>
-    <g class="a m5">
-      <text x="38" y="190.74">~</text>
-      <text x="38" y="209.74">~</text>
-      <text x="38" y="228.74">~</text>
-      <text x="38" y="247.74">~</text>
-      <text x="38" y="266.74">~</text>
-      <text x="38" y="285.74">~</text>
-      <text x="38" y="304.74">~</text>
-    </g>
-    <g class="a m38">
-      <animateTransform attributeName="transform" type="scale" values="0;1;0" keyTimes="0;0.12805;0.40854" calcMode="discrete" dur="8.2s" repeatCount="indefinite"/>
-      <g class="a m37">
+    <text x="41.4" y="171.74" font-size="11" fill="#768099">5</text>
+    <text x="58" y="171.74" font-size="11" fill="#E4E8F2">}</text>
+    <use class="a m5" href="#u1"/>
+    <use class="a m6" href="#u1"/>
+    <g class="a m39">
+      <animateTransform attributeName="transform" type="scale" values="0;1;0" keyTimes="0;0.12806;0.40855" calcMode="discrete" dur="8.2s" repeatCount="indefinite"/>
+      <g class="a m38">
         <rect x="32" y="206" width="444" height="28" fill="#232635" stroke="#BB9AF7" stroke-width="1.5"/>
         <g transform="translate(42 213.91)" fill="#E4E8F2">
-          <text font-size="10.5"><tspan y="9.66" fill="#BB9AF7">Note: </tspan><tspan class="a m6">r</tspan><tspan class="a m7">e</tspan><tspan class="a m8">t</tspan><tspan class="a m9">u</tspan><tspan class="a m10">r</tspan><tspan class="a m11">n</tspan><tspan class="a m12"> </tspan><tspan class="a m13">4</tspan><tspan class="a m14">0</tspan><tspan class="a m15">1</tspan><tspan class="a m16"> </tspan><tspan class="a m17">i</tspan><tspan class="a m18">n</tspan><tspan class="a m19">s</tspan><tspan class="a m20">t</tspan><tspan class="a m21">e</tspan><tspan class="a m22">a</tspan><tspan class="a m23">d</tspan><tspan class="a m24"> </tspan><tspan class="a m25">o</tspan><tspan class="a m26">f</tspan><tspan class="a m27"> </tspan><tspan class="a m28">t</tspan><tspan class="a m29">h</tspan><tspan class="a m30">r</tspan><tspan class="a m31">o</tspan><tspan class="a m32">w</tspan><tspan class="a m33">i</tspan><tspan class="a m34">n</tspan><tspan class="a m35">g</tspan></text>
-          <polygon points="0 0 1 0 1 12.18 0 12.18" class="a m36"/>
+          <text font-size="10.5"><tspan y="9.66" fill="#BB9AF7">Note: </tspan><tspan class="a m7">r</tspan><tspan class="a m8">e</tspan><tspan class="a m9">t</tspan><tspan class="a m10">u</tspan><tspan class="a m11">r</tspan><tspan class="a m12">n</tspan><tspan class="a m13"> </tspan><tspan class="a m14">4</tspan><tspan class="a m15">0</tspan><tspan class="a m16">1</tspan><tspan class="a m17"> </tspan><tspan class="a m18">i</tspan><tspan class="a m19">n</tspan><tspan class="a m20">s</tspan><tspan class="a m21">t</tspan><tspan class="a m22">e</tspan><tspan class="a m23">a</tspan><tspan class="a m24">d</tspan><tspan class="a m25"> </tspan><tspan class="a m26">o</tspan><tspan class="a m27">f</tspan><tspan class="a m28"> </tspan><tspan class="a m29">t</tspan><tspan class="a m30">h</tspan><tspan class="a m31">r</tspan><tspan class="a m32">o</tspan><tspan class="a m33">w</tspan><tspan class="a m34">i</tspan><tspan class="a m35">n</tspan><tspan class="a m36">g</tspan></text>
+          <polygon points="0 0 1 0 1 12.18 0 12.18" class="a m37"/>
         </g>
       </g>
     </g>
   </g>
-  <g class="a m41">
-    <g class="a m40" font-size="10" fill="#8C95AB">
+  <g class="a m42">
+    <g class="a m41" font-size="10" fill="#8C95AB">
       <rect x="21" y="202" width="466" height="192" fill="#151722"/>
       <rect x="21" y="202" width="466" height="20" fill="#232635"/>
       <rect x="21" y="202" width="466" height="1" fill="#7AA2F7"/>
@@ -248,15 +258,24 @@ svg{--canvas:#090A0E}
       <text x="40" y="365.4">Property 'uid' does not exist on type 'User'</text>
     </g>
   </g>
-  <g class="a m42" font-size="10">
+  <g class="a m43" font-size="10">
     <rect x="21" y="394" width="466" height="18" fill="#1A1C26"/>
     <rect x="21" y="394" width="57.2" height="18" fill="#9ECE6A"/>
     <text x="31.6" y="406.4" font-weight="700" fill="#111218">NORMAL</text>
     <text x="87.2" y="406.4" fill="#8C95AB">main</text>
     <text x="123.2" y="406.4" font-weight="600" fill="#E4E8F2">middleware.ts</text>
-    <text x="436" y="406.4" font-weight="600" fill="#7DCFFF">brief:2</text>
+    <text x="436" y="406.4" font-weight="600" fill="#7DCFFF">brief:1</text>
   </g>
-  <g class="a m43" font-size="10" fill="#8C95AB">
+  <g class="a m44" font-size="10" fill="#8C95AB">
+    <rect x="21" y="394" width="466" height="18" fill="#1A1C26"/>
+    <rect x="21" y="394" width="57.2" height="18" fill="#9ECE6A"/>
+    <text x="31.6" y="406.4" font-weight="700" fill="#111218">NORMAL</text>
+    <text x="87.2" y="406.4">main</text>
+    <text x="123.2" y="406.4" font-weight="600" fill="#E4E8F2">middleware.ts</text>
+    <text x="436" y="406.4" font-weight="600" fill="#7DCFFF">brief:2</text>
+    <text x="30" y="424.4">brief.nvim: noted middleware.ts:2-3 (2 total)</text>
+  </g>
+  <g class="a m45" font-size="10" fill="#8C95AB">
     <rect x="21" y="394" width="466" height="18" fill="#1A1C26"/>
     <rect x="21" y="394" width="57.2" height="18" fill="#9ECE6A"/>
     <text x="31.6" y="406.4" font-weight="700" fill="#111218">NORMAL</text>
@@ -265,7 +284,7 @@ svg{--canvas:#090A0E}
     <text x="436" y="406.4" font-weight="600" fill="#7DCFFF">brief:3</text>
     <text x="30" y="424.4">brief.nvim: staged 1 diagnostic</text>
   </g>
-  <g class="a m44" font-size="10">
+  <g class="a m46" font-size="10">
     <rect x="21" y="394" width="466" height="18" fill="#1A1C26"/>
     <rect x="21" y="394" width="57.2" height="18" fill="#9ECE6A"/>
     <text x="31.6" y="406.4" font-weight="700" fill="#111218">NORMAL</text>
@@ -273,7 +292,7 @@ svg{--canvas:#090A0E}
     <text x="123.2" y="406.4" font-weight="600" fill="#E4E8F2">brief://composer</text>
     <text x="436" y="406.4" font-weight="600" fill="#7DCFFF">brief:3</text>
   </g>
-  <g class="a m45" font-size="10" fill="#8C95AB">
+  <g class="a m47" font-size="10" fill="#8C95AB">
     <rect x="21" y="394" width="466" height="18" fill="#1A1C26"/>
     <rect x="21" y="394" width="57.2" height="18" fill="#9ECE6A"/>
     <text x="31.6" y="406.4" font-weight="700" fill="#111218">NORMAL</text>
@@ -281,10 +300,10 @@ svg{--canvas:#090A0E}
     <text x="123.2" y="406.4" font-weight="600" fill="#E4E8F2">middleware.ts</text>
     <text x="30" y="424.4">brief.nvim: sent to claude [rex]</text>
   </g>
-  <text x="508" y="395.74" font-size="11" fill="#8C95AB" class="a m46">❯</text>
-  <circle r="5" fill="#D97757" class="a m47"/>
-  <g class="a m49">
-    <g class="a m48" font-size="10.5" fill="#8C95AB">
+  <text x="508" y="395.74" font-size="11" fill="#8C95AB" class="a m48">❯</text>
+  <circle r="5" fill="#D97757" class="a m49"/>
+  <g class="a m51">
+    <g class="a m50" font-size="10.5" fill="#8C95AB">
       <rect x="506" y="108" width="282" height="96" fill="#1A1C24"/>
       <text x="514" y="127.57" font-weight="600" fill="#E4E8F2">❯ Fix auth flow &amp; errors:</text>
       <text x="514" y="147.4" font-size="10" xml:space="preserve" fill="#7DCFFF">  src/auth.ts:1-3</text>
@@ -296,23 +315,23 @@ svg{--canvas:#090A0E}
       <text x="508" y="395.57">❯</text>
     </g>
   </g>
-  <g transform="translate(254 376)" style="transform-origin:254px 376px" class="a m50">
+  <g transform="translate(254 376)" style="transform-origin:254px 376px" class="a m52">
     <rect x="-79.3" y="-12" width="158.6" height="24" fill="#1E2233" stroke="#7AA2F7" stroke-width="1.5"/>
     <text x="-56.1" y="3.74" font-weight="700" font-size="11" xml:space="preserve" fill="#7AA2F7">&lt;leader&gt;pa  stage</text>
   </g>
-  <g transform="translate(254 376)" style="transform-origin:254px 376px" class="a m51">
+  <g transform="translate(254 376)" style="transform-origin:254px 376px" class="a m53">
     <rect x="-75.4" y="-12" width="150.8" height="24" fill="#1E2233" stroke="#7AA2F7" stroke-width="1.5"/>
     <text x="-52.8" y="3.74" font-weight="700" font-size="11" xml:space="preserve" fill="#7AA2F7">&lt;leader&gt;pn  note</text>
   </g>
-  <g transform="translate(254 376)" style="transform-origin:254px 376px" class="a m52">
+  <g transform="translate(254 376)" style="transform-origin:254px 376px" class="a m54">
     <rect x="-75.4" y="-12" width="150.8" height="24" fill="#1E2233" stroke="#7AA2F7" stroke-width="1.5"/>
     <text x="-52.8" y="3.74" font-weight="700" font-size="11" xml:space="preserve" fill="#7AA2F7">&lt;leader&gt;dp  diag</text>
   </g>
-  <g transform="translate(254 376)" style="transform-origin:254px 376px" class="a m53">
+  <g transform="translate(254 376)" style="transform-origin:254px 376px" class="a m55">
     <rect x="-91" y="-12" width="182" height="24" fill="#1E2233" stroke="#7AA2F7" stroke-width="1.5"/>
     <text x="-66" y="3.74" font-weight="700" font-size="11" xml:space="preserve" fill="#7AA2F7">&lt;leader&gt;po  composer</text>
   </g>
-  <g transform="translate(254 376)" style="transform-origin:254px 376px" class="a m54">
+  <g transform="translate(254 376)" style="transform-origin:254px 376px" class="a m56">
     <rect x="-71.5" y="-12" width="143" height="24" fill="#1E2233" stroke="#7AA2F7" stroke-width="1.5"/>
     <text x="-49.5" y="3.74" font-weight="700" font-size="11" xml:space="preserve" fill="#7AA2F7">&lt;C-s&gt;  send all</text>
   </g>
