@@ -75,7 +75,7 @@ M.defaults = {
 		refactor = "Refactor the following code for clarity without changing behavior:",
 	},
 	keymaps = {
-		send = "<leader>p",
+		send = "<leader>pp",
 		add = "<leader>pa",
 		note = "<leader>pn",
 		toggle = "<leader>po",

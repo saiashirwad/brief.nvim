@@ -32,7 +32,7 @@ When you already run a coding agent in a side pane, you don't want a second chat
 ## Workflows
 
 ### 1. Quick one-shot
-Select code (or place cursor inside a function/method/class) → press `<leader>p` → type your prompt at the top of the split → press `<C-s>` (or `:wq`).
+Select code (or place cursor inside a function/method/class) → press `<leader>pp` → type your prompt at the top of the split → press `<C-s>` (or `:wq`).
 
 ### 2. Multi-file stacking
 1. In `auth.ts`, place cursor inside `verifySession` and press `<leader>pa` (*stage*). You stay in your buffer; gutter signs and virtual text mark the staged lines.
@@ -60,7 +60,7 @@ Set `keymaps = false` (or set individual keys to `false`) to disable defaults.
 
 | Key | Mode | Action |
 | --- | --- | --- |
-| `<leader>p` | `n`, `x` | Quick-send selection / treesitter node / line |
+| `<leader>pp` | `n`, `x` | Quick-send selection / treesitter node / line |
 | `<leader>pa` | `n`, `x` | Stage selection / treesitter node / line without leaving buffer |
 | `<leader>pn` | `n`, `x` | Stage with an inline review note |
 | `<leader>po` | `n` | Toggle persistent composer window |
