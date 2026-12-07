@@ -34,13 +34,28 @@ When you already run a coding agent in a side pane, you don't want a second chat
 ### 1. Quick one-shot
 Select code (or place cursor inside a function/method/class) → press `<leader>pp` → type your prompt at the top of the split → press `<C-s>` (or `:wq`).
 
-### 2. Multi-file stacking
+<p align="center">
+  <img src="assets/demo-quick-send.svg" alt="Quick send workflow in Rex: select lines in Neovim, press leader-pp to open the composer split, type a question, and press Ctrl-s to send it straight to Claude Code" width="760">
+</p>
+
+### 2. Multi-file stacking & inline notes
 1. In `auth.ts`, place cursor inside `verifySession` and press `<leader>pa` (*stage*). You stay in your buffer; gutter signs and virtual text mark the staged lines.
-2. Jump to `middleware.ts`, select an error branch, press `<leader>pn` (*note*), and type *"return 401 here instead of throwing"*.
+2. Jump to `middleware.ts`, select an error branch, press `<leader>pn` (*note*), and type *"return 401 instead of throwing"*.
 3. On a diagnostic, press `<leader>dp` or run `:Brief diag workspace`.
 4. Press `<leader>po` to open the persistent composer, review/edit your assembled prompt, and hit `<C-s>` to send.
 
-### 3. Composer buffer keymaps
+<p align="center">
+  <img src="assets/demo-stacking.svg" alt="Multi-file stacking workflow in Rex: stage code with leader-pa, attach an inline note with leader-pn, stage a diagnostic with leader-dp, open the persistent composer with leader-po, and send all 3 blocks together to Claude Code" width="760">
+</p>
+
+### 3. Smart references & paste-only
+Large clean selections stage as compact `file:start-end` references so you don't bloat the prompt. Press `ge` on any reference line inside the composer to expand it inline (or collapse it back), and `<leader>S` to paste into your agent **without** pressing Enter.
+
+<p align="center">
+  <img src="assets/demo-expand.svg" alt="Smart references and paste-only workflow in Rex: toggle file:start-end reference and fenced code block with ge, then paste into Claude Code without Enter using leader-S" width="760">
+</p>
+
+### Composer buffer keymaps
 
 Inside the `brief://composer` markdown buffer:
 
