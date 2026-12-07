@@ -1,0 +1,100 @@
+*brief.txt*  Code-first prompt composer for CLI coding agents
+
+==============================================================================
+CONTENTS                                                      *brief-contents*
+
+    1. Introduction ....................................... |brief-intro|
+    2. Commands ........................................... |brief-commands|
+    3. Composer Buffer .................................... |brief-composer|
+    4. Configuration ...................................... |brief-config|
+    5. Lua API ............................................ |brief-api|
+
+==============================================================================
+1. INTRODUCTION                                                  *brief-intro*
+
+`brief.nvim` is a code-first prompt composer for Neovim that lets you stage
+code selections, treesitter nodes, inline review notes, diagnostics, git
+hunks, and quickfix lists into a persistent markdown composer buffer, then
+send the assembled prompt to a CLI coding agent running in another terminal
+pane (Rex, tmux, Kitty, WezTerm, Ghostty, built-in `:terminal`, or clipboard).
+
+==============================================================================
+2. COMMANDS                                                   *brief-commands*
+
+:Brief [subcommand] [args]                                            *:Brief*
+    Main command with tab completion and optional `[range]`.
+
+    Subcommands:
+      toggle                  Toggle the composer window (default)
+      open                    Open and focus the composer window
+      send                    Stage selection/range/node and open composer
+      add                     Stage selection/range/node without opening
+      note [text]             Stage with an inline note
+      clear                   Clear staged draft and source extmarks
+      paste                   Paste composer to agent without Enter
+      diag [line|buf|workspace]
+                              Stage diagnostics
+      git [hunk|diff|staged]  Stage git diff context
+      qf                      Stage quickfix list
+      buffers                 Stage list of open buffer paths
+      template [name]         Prepend a prompt template
+      history                 Reload a previously sent prompt
+      pin                     Pin a target agent pane for this session
+      unpin                   Clear the pinned target
+
+==============================================================================
+3. COMPOSER BUFFER                                            *brief-composer*
+
+The composer buffer (`brief://composer`) is a persistent markdown buffer.
+Hiding its window with `q` keeps your staged items intact.
+
+Buffer-local mappings:
+  <C-s> / :w / :wq    Send prompt to coding agent
+  <leader>S           Paste prompt to coding agent without pressing Enter
+  q                   Hide composer window (keeps draft)
+  X                   Clear draft and close window
+  ge                  Toggle expand/collapse between file:start-end reference
+                      and inline fenced code block
+  gf / gd             Jump to source file and line under cursor
+  gp                  Pick and pin target agent pane
+
+==============================================================================
+4. CONFIGURATION                                                *brief-config*
+
+Call `require("brief").setup(opts)` to override defaults:
+  backend             "auto" | "rex" | "tmux" | "kitty" | "wezterm" |
+                      "ghostty" | "nvim_term" | "clipboard"
+  agents              List of foreground process names to match
+  search_all_tabs     Fall back to all tabs when none found in current tab
+  submit              Send Enter after pasting (default true)
+  focus_on_send       Focus agent pane after sending (default false)
+  clipboard_fallback  Copy to '+' register when no agent is found
+  format.mode         "auto" | "snippet" | "reference"
+  format.auto_max_lines
+                      Max lines to inline in auto mode (default 25)
+  composer.position   "botright" | "topleft" | "vertical" | "float"
+  keymaps             Table of keymaps, or `false` to disable all defaults
+
+==============================================================================
+5. LUA API                                                         *brief-api*
+
+require("brief").setup(opts)
+require("brief").send(opts)
+require("brief").add(opts)
+require("brief").note(opts)
+require("brief").diagnostics(scope, opts)
+require("brief").git(mode, opts)
+require("brief").quickfix(opts)
+require("brief").buffers(opts)
+require("brief").open()
+require("brief").toggle()
+require("brief").clear()
+require("brief").submit(opts)
+require("brief").template(name)
+require("brief").history()
+require("brief").pin()
+require("brief").unpin()
+require("brief").status()
+require("brief").operator(action)
+
+vim:tw=78:ts=8:ft=help:norl:
