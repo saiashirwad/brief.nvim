@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 450" width="820" height="450" role="img" aria-labelledby="t d" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-weight="400">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 804 434" width="804" height="434" role="img" aria-labelledby="t d" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-weight="400">
   <title id="t">brief.nvim — Quick Send in Rex</title>
   <desc id="d">Select code in Neovim, press &lt;leader&gt;pp to open the prefilled composer split, type a question, and press &lt;C-s&gt; to send it to the Claude Code pane in Rex.</desc>
   <style><![CDATA[
-svg{--canvas:#090A0E}
-@media (prefers-color-scheme:light){svg{--canvas:#EEF1F6}}
+svg{--chrome:#11111B;--tabActive:#1E1E2E;--tabBorder:#45475A;--tabInactiveBorder:#313244;--blockBg:#1E1E2E;--blockBorder:#313244;--blockFocus:#B4BEFE;--surface:#181825;--surfaceHi:#313244;--composerBg:#181825;--fg:#CDD6F4;--muted:#A6ADC8;--dim:#9399B2;--blue:#89B4FA;--cyan:#74C7EC;--purple:#CBA6F7;--green:#A6E3A1;--amber:#F9E2AF;--red:#F38BA8;--selection:#313244;--claude:#D97757;--claudePromptBg:#262637;--diffDelBg:#3B222C;--diffAddBg:#213529;--keyBg:#262637;--keyBorder:#89B4FA;--modeFg:#11111B}
+@media (prefers-color-scheme:light){svg{--chrome:#DCE0E8;--tabActive:#EFF1F5;--tabBorder:#BCC0CC;--tabInactiveBorder:#CCD0DA;--blockBg:#EFF1F5;--blockBorder:#CCD0DA;--blockFocus:#7287FD;--surface:#E6E9EF;--surfaceHi:#CCD0DA;--composerBg:#E6E9EF;--fg:#4C4F69;--muted:#5C5F77;--dim:#6C6F85;--blue:#1E66F5;--cyan:#04A5E5;--purple:#8839EF;--green:#40A02B;--amber:#DF8E1D;--red:#D20F39;--selection:#CCD0DA;--claude:#D97757;--claudePromptBg:#E6E9EF;--diffDelBg:#F5D5DC;--diffAddBg:#D6EBD4;--keyBg:#E6E9EF;--keyBorder:#1E66F5;--modeFg:#EFF1F5}}
 
 .a{animation-duration:7.3s;animation-iteration-count:infinite;animation-fill-mode:both;animation-timing-function:cubic-bezier(.23,1,.32,1);animation-delay:var(--t0,0s)}
 @keyframes k1{0%,10.685%,25.753%,100%{opacity:0}14.795%,23.288%{opacity:0.9}}
@@ -102,7 +102,7 @@ svg{--canvas:#090A0E}
 @keyframes k48{0%,64.657%{visibility:visible}64.658%,100%{visibility:hidden}}
 .m47{animation-name:k48;animation-timing-function:steps(1)}
 @keyframes k49{0%,59.589%,64.658%,100%{visibility:hidden}59.59%,64.657%{visibility:visible}}
-@keyframes k50{0%,59.589%{translate:482px 282px}64.658%,100%{translate:512px 126px}}
+@keyframes k50{0%,59.589%{translate:474px 276px}64.658%,100%{translate:504px 116px}}
 .m48{animation-name:k49,k50;animation-timing-function:steps(1),cubic-bezier(.77,0,.175,1)}
 @keyframes k51{0%,71.507%{translate:0 6px;opacity:0}75.616%,100%{translate:0 0;opacity:1}}
 .m49{animation-name:k51}
@@ -120,143 +120,142 @@ svg{--canvas:#090A0E}
 @media (prefers-reduced-motion:reduce){.a{animation-delay:-7.29s!important;animation-play-state:paused!important}}
 ]]></style>
   <defs>
-    <g id="u1" font-size="11" fill="#768099">
-      <text x="38" y="247.74">~</text>
-      <text x="38" y="266.74">~</text>
-      <text x="38" y="285.74">~</text>
-      <text x="38" y="304.74">~</text>
-      <text x="38" y="323.74">~</text>
+    <g id="u1" font-size="11" fill="var(--dim)">
+      <text x="28" y="237.74">~</text>
+      <text x="28" y="256.74">~</text>
+      <text x="28" y="275.74">~</text>
+      <text x="28" y="294.74">~</text>
+      <text x="28" y="313.74">~</text>
     </g>
   </defs>
-  <rect width="820" height="450" fill="var(--canvas)"/>
-  <rect x="14" y="14" width="792" height="422" fill="#14151B" stroke="#2D3040" stroke-width="1.5"/>
-  <circle cx="32" cy="31" r="5" fill="#FF5F56"/>
-  <circle cx="48" cy="31" r="5" fill="#FFBD2E"/>
-  <circle cx="64" cy="31" r="5" fill="#27C93F"/>
-  <rect x="84" y="20" width="216" height="22" fill="#1E202A" stroke="#2D3040"/>
-  <circle cx="97" cy="31" r="3.5" fill="#9ECE6A"/>
-  <text x="108" y="34.74" font-weight="600" font-size="11" fill="#E4E8F2">app · nvim | claude</text>
-  <rect x="306" y="20" width="86" height="22" fill="#14151B" stroke="#20222E"/>
-  <text x="320.65" y="34.57" font-size="10.5" fill="#8C95AB">zsh · dev</text>
-  <text x="710.1" y="34.57" font-weight="600" font-size="10.5" fill="#8C95AB">1. Quick Send</text>
-  <rect x="20" y="54" width="468" height="376" fill="#111218" stroke="#3B4261"/>
-  <rect x="494" y="54" width="306" height="376" fill="#111218" stroke="#242736"/>
-  <rect x="508" y="68" width="18" height="12" fill="#D97757"/>
-  <rect x="512" y="71" width="3" height="3" fill="#111218"/>
-  <rect x="519" y="71" width="3" height="3" fill="#111218"/>
-  <rect x="510" y="80" width="3" height="3" fill="#D97757"/>
-  <rect x="515" y="80" width="3" height="3" fill="#D97757"/>
-  <rect x="521" y="80" width="3" height="3" fill="#D97757"/>
-  <text x="534" y="76.91" font-weight="700" font-size="11.5" fill="#E4E8F2">Claude Code</text>
-  <text x="534" y="89.4" font-size="10" fill="#8C95AB">Opus · ~/code/app</text>
-  <rect x="506" y="98" width="282" height="1" fill="#242736"/>
-  <rect x="506" y="378" width="282" height="1" fill="#242736"/>
-  <rect x="506" y="406" width="282" height="1" fill="#242736"/>
-  <text x="508" y="421.4" font-size="10" fill="#768099">⏵⏵ accept edits on · shift+tab</text>
-  <rect x="21" y="55" width="466" height="22" fill="#14151B"/>
-  <rect x="21" y="77" width="466" height="1" fill="#242736"/>
-  <rect x="22" y="56" width="76" height="21" fill="#111218"/>
-  <rect x="22" y="55" width="76" height="2" fill="#7AA2F7"/>
-  <text x="37.95" y="69.57" font-weight="600" font-size="10.5" fill="#E4E8F2">auth.ts</text>
-  <rect x="100" y="56" width="117.6" height="21" fill="#14151B"/>
-  <text x="117.85" y="69.57" font-size="10.5" fill="#8C95AB">middleware.ts</text>
-  <rect x="27" y="121" width="454" height="76" fill="#283B5E" class="a m1"/>
-  <text x="41.4" y="95.74" font-size="11" fill="#768099">1</text>
-  <text font-size="11" fill="#BB9AF7"><tspan x="58" y="95.74">export async function </tspan><tspan x="203.2" fill="#7AA2F7">verifySession</tspan><tspan x="289" fill="#E4E8F2">(tok: string) {</tspan></text>
-  <text x="41.4" y="114.74" font-size="11" fill="#768099">2</text>
-  <text font-size="11" xml:space="preserve" fill="#E4E8F2"><tspan x="58" y="114.74" fill="#BB9AF7">  const </tspan><tspan x="110.8">cached = cache.</tspan><tspan x="209.8" fill="#7AA2F7">get</tspan><tspan x="229.6">(tok);</tspan></text>
-  <text x="41.4" y="133.74" font-size="11" fill="#768099">3</text>
-  <text font-size="11" xml:space="preserve" fill="#E4E8F2"><tspan x="58" y="133.74" fill="#BB9AF7">  if </tspan><tspan x="91">(!cached || cached.exp &lt; </tspan><tspan x="256" fill="#7DCFFF">Date</tspan><tspan x="282.4">.now()) {</tspan></text>
-  <text x="41.4" y="152.74" font-size="11" fill="#768099">4</text>
-  <text font-size="11" xml:space="preserve" fill="#E4E8F2"><tspan x="58" y="152.74">    cache.</tspan><tspan x="124" fill="#7AA2F7">delete</tspan><tspan x="163.6">(tok);</tspan></text>
-  <text x="41.4" y="171.74" font-size="11" fill="#768099">5</text>
-  <text font-size="11" xml:space="preserve" fill="#BB9AF7"><tspan x="58" y="171.74">    return </tspan><tspan x="130.6" fill="#E0AF68">null</tspan><tspan x="157" fill="#E4E8F2">;</tspan></text>
-  <text x="41.4" y="190.74" font-size="11" fill="#768099">6</text>
-  <text x="58" y="190.74" font-size="11" xml:space="preserve" fill="#E4E8F2">  }</text>
-  <text x="41.4" y="209.74" font-size="11" fill="#768099">7</text>
-  <text font-size="11" xml:space="preserve" fill="#BB9AF7"><tspan x="58" y="209.74">  return </tspan><tspan x="117.4" fill="#E4E8F2">cached.user;</tspan></text>
-  <text x="41.4" y="228.74" font-size="11" fill="#768099">8</text>
-  <text x="58" y="228.74" font-size="11" fill="#E4E8F2">}</text>
+  <rect x="4" y="4" width="796" height="426" rx="14" fill="var(--chrome)" stroke="var(--tabBorder)" stroke-width="1.5"/>
+  <circle cx="22" cy="21" r="5" fill="#FF5F56"/>
+  <circle cx="38" cy="21" r="5" fill="#FFBD2E"/>
+  <circle cx="54" cy="21" r="5" fill="#27C93F"/>
+  <rect x="74" y="10" width="216" height="22" rx="6" fill="var(--tabActive)" stroke="var(--tabBorder)"/>
+  <circle cx="87" cy="21" r="3.5" fill="var(--green)"/>
+  <text x="98" y="24.74" font-weight="600" font-size="11" fill="var(--fg)">app · nvim | claude</text>
+  <rect x="296" y="10" width="86" height="22" rx="6" fill="var(--chrome)" stroke="var(--tabInactiveBorder)"/>
+  <text x="310.65" y="24.57" font-size="10.5" fill="var(--muted)">zsh · dev</text>
+  <text x="392.1" y="25.42" font-size="13" fill="var(--dim)">+</text>
+  <rect x="10" y="44" width="470" height="380" rx="9" fill="var(--blockBg)" stroke="var(--blockFocus)"/>
+  <rect x="486" y="44" width="308" height="380" rx="9" fill="var(--blockBg)" stroke="var(--blockBorder)"/>
+  <rect x="500" y="58" width="18" height="12" rx="2" fill="var(--claude)"/>
+  <rect x="504" y="61" width="3" height="3" fill="var(--blockBg)"/>
+  <rect x="511" y="61" width="3" height="3" fill="var(--blockBg)"/>
+  <rect x="502" y="70" width="3" height="3" fill="var(--claude)"/>
+  <rect x="507" y="70" width="3" height="3" fill="var(--claude)"/>
+  <rect x="513" y="70" width="3" height="3" fill="var(--claude)"/>
+  <text x="526" y="66.91" font-weight="700" font-size="11.5" fill="var(--fg)">Claude Code</text>
+  <text x="526" y="79.4" font-size="10" fill="var(--muted)">Opus · ~/code/app</text>
+  <rect x="498" y="88" width="284" height="1" fill="var(--blockBorder)"/>
+  <rect x="498" y="372" width="284" height="1" fill="var(--blockBorder)"/>
+  <rect x="498" y="400" width="284" height="1" fill="var(--blockBorder)"/>
+  <text x="500" y="415.4" font-size="10" fill="var(--dim)">⏵⏵ accept edits on · shift+tab</text>
+  <rect x="11" y="45" width="468" height="22" rx="8" fill="var(--chrome)"/>
+  <rect x="11" y="67" width="468" height="1" fill="var(--blockBorder)"/>
+  <rect x="12" y="46" width="76" height="21" fill="var(--blockBg)"/>
+  <rect x="12" y="45" width="76" height="2" fill="var(--blue)"/>
+  <text x="27.95" y="59.57" font-weight="600" font-size="10.5" fill="var(--fg)">auth.ts</text>
+  <rect x="90" y="46" width="117.6" height="21" fill="var(--chrome)"/>
+  <text x="107.85" y="59.57" font-size="10.5" fill="var(--muted)">middleware.ts</text>
+  <rect x="17" y="111" width="456" height="76" fill="var(--selection)" class="a m1"/>
+  <text x="31.4" y="85.74" font-size="11" fill="var(--dim)">1</text>
+  <text font-size="11" fill="var(--purple)"><tspan x="48" y="85.74">export async function </tspan><tspan x="193.2" fill="var(--blue)">verifySession</tspan><tspan x="279" fill="var(--fg)">(tok: string) {</tspan></text>
+  <text x="31.4" y="104.74" font-size="11" fill="var(--dim)">2</text>
+  <text font-size="11" xml:space="preserve" fill="var(--fg)"><tspan x="48" y="104.74" fill="var(--purple)">  const </tspan><tspan x="100.8">cached = cache.</tspan><tspan x="199.8" fill="var(--blue)">get</tspan><tspan x="219.6">(tok);</tspan></text>
+  <text x="31.4" y="123.74" font-size="11" fill="var(--dim)">3</text>
+  <text font-size="11" xml:space="preserve" fill="var(--fg)"><tspan x="48" y="123.74" fill="var(--purple)">  if </tspan><tspan x="81">(!cached || cached.exp &lt; </tspan><tspan x="246" fill="var(--cyan)">Date</tspan><tspan x="272.4">.now()) {</tspan></text>
+  <text x="31.4" y="142.74" font-size="11" fill="var(--dim)">4</text>
+  <text font-size="11" xml:space="preserve" fill="var(--fg)"><tspan x="48" y="142.74">    cache.</tspan><tspan x="114" fill="var(--blue)">delete</tspan><tspan x="153.6">(tok);</tspan></text>
+  <text x="31.4" y="161.74" font-size="11" fill="var(--dim)">5</text>
+  <text font-size="11" xml:space="preserve" fill="var(--purple)"><tspan x="48" y="161.74">    return </tspan><tspan x="120.6" fill="var(--amber)">null</tspan><tspan x="147" fill="var(--fg)">;</tspan></text>
+  <text x="31.4" y="180.74" font-size="11" fill="var(--dim)">6</text>
+  <text x="48" y="180.74" font-size="11" xml:space="preserve" fill="var(--fg)">  }</text>
+  <text x="31.4" y="199.74" font-size="11" fill="var(--dim)">7</text>
+  <text font-size="11" xml:space="preserve" fill="var(--purple)"><tspan x="48" y="199.74">  return </tspan><tspan x="107.4" fill="var(--fg)">cached.user;</tspan></text>
+  <text x="31.4" y="218.74" font-size="11" fill="var(--dim)">8</text>
+  <text x="48" y="218.74" font-size="11" fill="var(--fg)">}</text>
   <use class="a m2" href="#u1"/>
   <use class="a m3" href="#u1"/>
   <g class="a m43">
     <animateTransform attributeName="transform" type="scale" values="0;1;0" keyTimes="0;0.16439;0.65754" calcMode="discrete" dur="7.3s" repeatCount="indefinite"/>
-    <g class="a m42" font-size="10" fill="#E4E8F2">
-      <rect x="21" y="246" width="466" height="148" fill="#151722"/>
-      <rect x="21" y="246" width="466" height="20" fill="#232635"/>
-      <rect x="21" y="246" width="466" height="1" fill="#7AA2F7"/>
-      <text x="30" y="259.4" font-weight="600" fill="#7AA2F7">brief (1 staged) — &lt;C-s&gt; send | q hide</text>
-      <g transform="translate(32 275.62)">
+    <g class="a m42" font-size="10" fill="var(--fg)">
+      <rect x="11" y="240" width="468" height="148" fill="var(--composerBg)"/>
+      <rect x="11" y="240" width="468" height="20" fill="var(--surfaceHi)"/>
+      <rect x="11" y="240" width="468" height="1" fill="var(--blue)"/>
+      <text x="20" y="253.4" font-weight="600" fill="var(--blue)">brief (1 staged) — &lt;C-s&gt; send | q hide</text>
+      <g transform="translate(22 269.62)">
         <text font-size="11"><tspan y="10.12" class="a m4">W</tspan><tspan class="a m5">h</tspan><tspan class="a m6">y</tspan><tspan class="a m7"> </tspan><tspan class="a m8">d</tspan><tspan class="a m9">o</tspan><tspan class="a m10">e</tspan><tspan class="a m11">s</tspan><tspan class="a m12"> </tspan><tspan class="a m13">t</tspan><tspan class="a m14">h</tspan><tspan class="a m15">i</tspan><tspan class="a m16">s</tspan><tspan class="a m17"> </tspan><tspan class="a m18">r</tspan><tspan class="a m19">e</tspan><tspan class="a m20">t</tspan><tspan class="a m21">u</tspan><tspan class="a m22">r</tspan><tspan class="a m23">n</tspan><tspan class="a m24"> </tspan><tspan class="a m25">n</tspan><tspan class="a m26">u</tspan><tspan class="a m27">l</tspan><tspan class="a m28">l</tspan><tspan class="a m29"> </tspan><tspan class="a m30">o</tspan><tspan class="a m31">n</tspan><tspan class="a m32"> </tspan><tspan class="a m33">r</tspan><tspan class="a m34">e</tspan><tspan class="a m35">f</tspan><tspan class="a m36">r</tspan><tspan class="a m37">e</tspan><tspan class="a m38">s</tspan><tspan class="a m39">h</tspan><tspan class="a m40">?</tspan></text>
         <polygon points="0 0 1 0 1 12.76 0 12.76" class="a m41"/>
       </g>
-      <text x="32" y="311.57" font-size="10.5" fill="#7DCFFF">src/auth.ts:3-6</text>
-      <text x="32" y="329.4" fill="#8C95AB">```ts</text>
-      <text x="32" y="345.4">if (!cached || cached.exp &lt; Date.now()) {</text>
-      <text x="32" y="361.4" xml:space="preserve">  cache.delete(tok); return null;</text>
-      <text x="32" y="377.4" fill="#8C95AB">```</text>
+      <text x="22" y="305.57" font-size="10.5" fill="var(--cyan)">src/auth.ts:3-6</text>
+      <text x="22" y="323.4" fill="var(--muted)">```ts</text>
+      <text x="22" y="339.4">if (!cached || cached.exp &lt; Date.now()) {</text>
+      <text x="22" y="355.4" xml:space="preserve">  cache.delete(tok); return null;</text>
+      <text x="22" y="371.4" fill="var(--muted)">```</text>
     </g>
   </g>
   <g class="a m44" font-size="10">
-    <rect x="21" y="394" width="466" height="18" fill="#1A1C26"/>
-    <rect x="21" y="394" width="57.2" height="18" fill="#9ECE6A"/>
-    <text x="31.6" y="406.4" font-weight="700" fill="#111218">NORMAL</text>
-    <text x="87.2" y="406.4" fill="#8C95AB">main</text>
-    <text x="123.2" y="406.4" font-weight="600" fill="#E4E8F2">auth.ts</text>
+    <rect x="11" y="388" width="468" height="18" fill="var(--surface)"/>
+    <rect x="11" y="388" width="57.2" height="18" fill="var(--green)"/>
+    <text x="21.6" y="400.4" font-weight="700" fill="var(--modeFg)">NORMAL</text>
+    <text x="77.2" y="400.4" fill="var(--muted)">main</text>
+    <text x="113.2" y="400.4" font-weight="600" fill="var(--fg)">auth.ts</text>
   </g>
-  <g class="a m45" font-size="10" fill="#8C95AB">
-    <rect x="21" y="394" width="466" height="18" fill="#1A1C26"/>
-    <rect x="21" y="394" width="57.2" height="18" fill="#BB9AF7"/>
-    <text x="31.6" y="406.4" font-weight="700" fill="#111218">VISUAL</text>
-    <text x="87.2" y="406.4">main</text>
-    <text x="123.2" y="406.4" font-weight="600" fill="#E4E8F2">auth.ts</text>
-    <text x="30" y="424.4">-- VISUAL LINE --</text>
+  <g class="a m45" font-size="10" fill="var(--muted)">
+    <rect x="11" y="388" width="468" height="18" fill="var(--surface)"/>
+    <rect x="11" y="388" width="57.2" height="18" fill="var(--purple)"/>
+    <text x="21.6" y="400.4" font-weight="700" fill="var(--modeFg)">VISUAL</text>
+    <text x="77.2" y="400.4">main</text>
+    <text x="113.2" y="400.4" font-weight="600" fill="var(--fg)">auth.ts</text>
+    <text x="20" y="418.4">-- VISUAL LINE --</text>
   </g>
-  <g class="a m46" font-size="10" fill="#8C95AB">
-    <rect x="21" y="394" width="466" height="18" fill="#1A1C26"/>
-    <rect x="21" y="394" width="57.2" height="18" fill="#7AA2F7"/>
-    <text x="31.6" y="406.4" font-weight="700" fill="#111218">INSERT</text>
-    <text x="87.2" y="406.4">main</text>
-    <text x="123.2" y="406.4" font-weight="600" fill="#E4E8F2">brief://composer</text>
-    <text x="436" y="406.4" font-weight="600" fill="#7DCFFF">brief:1</text>
-    <text x="30" y="424.4">-- INSERT --</text>
+  <g class="a m46" font-size="10" fill="var(--muted)">
+    <rect x="11" y="388" width="468" height="18" fill="var(--surface)"/>
+    <rect x="11" y="388" width="57.2" height="18" fill="var(--blue)"/>
+    <text x="21.6" y="400.4" font-weight="700" fill="var(--modeFg)">INSERT</text>
+    <text x="77.2" y="400.4">main</text>
+    <text x="113.2" y="400.4" font-weight="600" fill="var(--fg)">brief://composer</text>
+    <text x="428" y="400.4" font-weight="600" fill="var(--cyan)">brief:1</text>
+    <text x="20" y="418.4">-- INSERT --</text>
   </g>
-  <g class="a m3" font-size="10" fill="#8C95AB">
-    <rect x="21" y="394" width="466" height="18" fill="#1A1C26"/>
-    <rect x="21" y="394" width="57.2" height="18" fill="#9ECE6A"/>
-    <text x="31.6" y="406.4" font-weight="700" fill="#111218">NORMAL</text>
-    <text x="87.2" y="406.4">main</text>
-    <text x="123.2" y="406.4" font-weight="600" fill="#E4E8F2">auth.ts</text>
-    <text x="30" y="424.4">brief.nvim: sent to claude [rex]</text>
+  <g class="a m3" font-size="10" fill="var(--muted)">
+    <rect x="11" y="388" width="468" height="18" fill="var(--surface)"/>
+    <rect x="11" y="388" width="57.2" height="18" fill="var(--green)"/>
+    <text x="21.6" y="400.4" font-weight="700" fill="var(--modeFg)">NORMAL</text>
+    <text x="77.2" y="400.4">main</text>
+    <text x="113.2" y="400.4" font-weight="600" fill="var(--fg)">auth.ts</text>
+    <text x="20" y="418.4">brief.nvim: sent to claude [rex]</text>
   </g>
-  <text x="508" y="395.74" font-size="11" fill="#8C95AB" class="a m47">❯ Try "fix typecheck errors"</text>
-  <circle r="5" fill="#D97757" class="a m48"/>
+  <text x="500" y="389.74" font-size="11" fill="var(--muted)" class="a m47">❯ Try "fix typecheck errors"</text>
+  <circle r="5" fill="var(--claude)" class="a m48"/>
   <g class="a m51">
-    <g class="a m50" font-size="10.5" fill="#E4E8F2">
-      <rect x="506" y="108" width="282" height="62" fill="#1A1C24"/>
-      <text x="514" y="127.57" font-weight="600">❯ Why does this return null</text>
-      <text x="514" y="142.57" font-weight="600" xml:space="preserve">  on refresh?</text>
-      <text x="514" y="159.4" font-size="10" xml:space="preserve" fill="#7DCFFF">  src/auth.ts:3-6</text>
-      <g class="a m49" fill="#9ECE6A">
-        <text><tspan x="508" y="193.57">● </tspan><tspan x="520.6" font-weight="700" fill="#E4E8F2">Read</tspan><tspan x="545.8" fill="#E4E8F2">(src/auth.ts)</tspan></text>
-        <text x="516" y="209.4" font-size="10" xml:space="preserve" fill="#8C95AB">⎿  Read 8 lines</text>
-        <text fill="#D97757"><tspan x="508" y="235.57">● </tspan><tspan x="520.6" fill="#E4E8F2">cached.exp is in seconds,</tspan></text>
-        <text x="520" y="251.57" fill="#E4E8F2">while Date.now() is in ms.</text>
-        <text><tspan x="508" y="277.57">● </tspan><tspan x="520.6" font-weight="700" fill="#E4E8F2">Update</tspan><tspan x="558.4" fill="#E4E8F2">(src/auth.ts)</tspan></text>
-        <rect x="514" y="284" width="274" height="16" fill="#311B24"/>
-        <text x="518" y="295.23" font-size="9.5" fill="#F7768E">- cached.exp &lt; Date.now()</text>
-        <rect x="514" y="302" width="274" height="16" fill="#1B2E24"/>
-        <text x="518" y="313.23" font-size="9.5">+ cached.exp * 1000 &lt; Date.now()</text>
-        <text x="508" y="395.57" fill="#8C95AB">❯</text>
+    <g class="a m50" font-size="10.5" fill="var(--fg)">
+      <rect x="498" y="98" width="284" height="62" rx="6" fill="var(--claudePromptBg)"/>
+      <text x="506" y="117.57" font-weight="600">❯ Why does this return null</text>
+      <text x="506" y="132.57" font-weight="600" xml:space="preserve">  on refresh?</text>
+      <text x="506" y="149.4" font-size="10" xml:space="preserve" fill="var(--cyan)">  src/auth.ts:3-6</text>
+      <g class="a m49" fill="var(--green)">
+        <text><tspan x="500" y="183.57">● </tspan><tspan x="512.6" font-weight="700" fill="var(--fg)">Read</tspan><tspan x="537.8" fill="var(--fg)">(src/auth.ts)</tspan></text>
+        <text x="508" y="199.4" font-size="10" xml:space="preserve" fill="var(--muted)">⎿  Read 8 lines</text>
+        <text fill="var(--claude)"><tspan x="500" y="225.57">● </tspan><tspan x="512.6" fill="var(--fg)">cached.exp is in seconds,</tspan></text>
+        <text x="512" y="241.57" fill="var(--fg)">while Date.now() is in ms.</text>
+        <text><tspan x="500" y="267.57">● </tspan><tspan x="512.6" font-weight="700" fill="var(--fg)">Update</tspan><tspan x="550.4" fill="var(--fg)">(src/auth.ts)</tspan></text>
+        <rect x="506" y="274" width="276" height="16" rx="2" fill="var(--diffDelBg)"/>
+        <text x="510" y="285.23" font-size="9.5" fill="var(--red)">- cached.exp &lt; Date.now()</text>
+        <rect x="506" y="292" width="276" height="16" rx="2" fill="var(--diffAddBg)"/>
+        <text x="510" y="303.23" font-size="9.5">+ cached.exp * 1000 &lt; Date.now()</text>
+        <text x="500" y="389.57" fill="var(--muted)">❯</text>
       </g>
     </g>
   </g>
-  <g transform="translate(254 376)" style="transform-origin:254px 376px" class="a m52">
-    <rect x="-52" y="-12" width="104" height="24" fill="#1E2233" stroke="#7AA2F7" stroke-width="1.5"/>
-    <text x="-33" y="3.74" font-weight="700" font-size="11" fill="#7AA2F7">&lt;leader&gt;pp</text>
+  <g transform="translate(245 370)" style="transform-origin:245px 370px" class="a m52">
+    <rect x="-52" y="-12" width="104" height="24" rx="6" fill="var(--keyBg)" stroke="var(--keyBorder)" stroke-width="1.5"/>
+    <text x="-33" y="3.74" font-weight="700" font-size="11" fill="var(--blue)">&lt;leader&gt;pp</text>
   </g>
-  <g transform="translate(254 376)" style="transform-origin:254px 376px" class="a m53">
-    <rect x="-55.9" y="-12" width="111.8" height="24" fill="#1E2233" stroke="#7AA2F7" stroke-width="1.5"/>
-    <text x="-36.3" y="3.74" font-weight="700" font-size="11" xml:space="preserve" fill="#7AA2F7">&lt;C-s&gt;  send</text>
+  <g transform="translate(245 370)" style="transform-origin:245px 370px" class="a m53">
+    <rect x="-55.9" y="-12" width="111.8" height="24" rx="6" fill="var(--keyBg)" stroke="var(--keyBorder)" stroke-width="1.5"/>
+    <text x="-36.3" y="3.74" font-weight="700" font-size="11" xml:space="preserve" fill="var(--blue)">&lt;C-s&gt;  send</text>
   </g>
 </svg>

@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 450" width="820" height="450" role="img" aria-labelledby="t d" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-weight="400">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 804 434" width="804" height="434" role="img" aria-labelledby="t d" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-weight="400">
   <title id="t">brief.nvim — Smart References &amp; Paste-Only in Rex</title>
   <desc id="d">Large clean files stage as compact file:start-end references. Press ge in the composer to expand or collapse inline snippets, and &lt;leader&gt;S to paste into Claude Code without pressing Enter.</desc>
   <style><![CDATA[
-svg{--canvas:#090A0E}
-@media (prefers-color-scheme:light){svg{--canvas:#EEF1F6}}
+svg{--chrome:#11111B;--tabActive:#1E1E2E;--tabBorder:#45475A;--tabInactiveBorder:#313244;--blockBg:#1E1E2E;--blockBorder:#313244;--blockFocus:#B4BEFE;--surface:#181825;--surfaceHi:#313244;--composerBg:#181825;--fg:#CDD6F4;--muted:#A6ADC8;--dim:#9399B2;--blue:#89B4FA;--cyan:#74C7EC;--purple:#CBA6F7;--green:#A6E3A1;--amber:#F9E2AF;--red:#F38BA8;--selection:#313244;--claude:#D97757;--claudePromptBg:#262637;--diffDelBg:#3B222C;--diffAddBg:#213529;--keyBg:#262637;--keyBorder:#89B4FA;--modeFg:#11111B}
+@media (prefers-color-scheme:light){svg{--chrome:#DCE0E8;--tabActive:#EFF1F5;--tabBorder:#BCC0CC;--tabInactiveBorder:#CCD0DA;--blockBg:#EFF1F5;--blockBorder:#CCD0DA;--blockFocus:#7287FD;--surface:#E6E9EF;--surfaceHi:#CCD0DA;--composerBg:#E6E9EF;--fg:#4C4F69;--muted:#5C5F77;--dim:#6C6F85;--blue:#1E66F5;--cyan:#04A5E5;--purple:#8839EF;--green:#40A02B;--amber:#DF8E1D;--red:#D20F39;--selection:#CCD0DA;--claude:#D97757;--claudePromptBg:#E6E9EF;--diffDelBg:#F5D5DC;--diffAddBg:#D6EBD4;--keyBg:#E6E9EF;--keyBorder:#1E66F5;--modeFg:#EFF1F5}}
 
 .a{animation-duration:6.4s;animation-iteration-count:infinite;animation-fill-mode:both;animation-timing-function:cubic-bezier(.23,1,.32,1);animation-delay:var(--t0,0s)}
 @keyframes k1{0%,20.312%{visibility:visible}20.313%,100%{visibility:hidden}}
@@ -19,7 +19,7 @@ svg{--canvas:#090A0E}
 @keyframes k6{0%,75.312%{visibility:visible}75.313%,100%{visibility:hidden}}
 .m6{animation-name:k6;animation-timing-function:steps(1)}
 @keyframes k7{0%,69.531%,75.313%,100%{visibility:hidden}69.532%,75.312%{visibility:visible}}
-@keyframes k8{0%,69.531%{translate:484px 166px}75.313%,100%{translate:512px 366px}}
+@keyframes k8{0%,69.531%{translate:476px 156px}75.313%,100%{translate:504px 360px}}
 .m7{animation-name:k7,k8;animation-timing-function:steps(1),cubic-bezier(.77,0,.175,1)}
 @keyframes k9{0%,13.333%,30%,33.333%,46.667%,63.333%,66.667%,80%,96.667%,100%{opacity:1}16.667%,26.667%,50%,60%,83.333%,93.333%{opacity:0}}
 .m8{animation-name:k9;animation-duration:3.2s}
@@ -40,95 +40,94 @@ svg{--canvas:#090A0E}
 @media (prefers-reduced-motion:reduce){.a{animation-delay:-3.19s!important;animation-play-state:paused!important}}
 ]]></style>
   <defs>
-    <g id="u1" font-size="11" fill="#768099">
-      <text x="36" y="171.57" font-size="10.5" fill="#8C95AB">Compact reference — Claude reads the file directly.</text>
-      <text x="38" y="199.74">~</text>
-      <text x="38" y="218.74">~</text>
-      <text x="38" y="237.74">~</text>
-      <text x="38" y="256.74">~</text>
-      <text x="38" y="275.74">~</text>
-      <text x="38" y="294.74">~</text>
+    <g id="u1" font-size="11" fill="var(--dim)">
+      <text x="26" y="161.57" font-size="10.5" fill="var(--muted)">Compact reference — Claude reads the file directly.</text>
+      <text x="28" y="189.74">~</text>
+      <text x="28" y="208.74">~</text>
+      <text x="28" y="227.74">~</text>
+      <text x="28" y="246.74">~</text>
+      <text x="28" y="265.74">~</text>
+      <text x="28" y="284.74">~</text>
     </g>
   </defs>
-  <rect width="820" height="450" fill="var(--canvas)"/>
-  <rect x="14" y="14" width="792" height="422" fill="#14151B" stroke="#2D3040" stroke-width="1.5"/>
-  <circle cx="32" cy="31" r="5" fill="#FF5F56"/>
-  <circle cx="48" cy="31" r="5" fill="#FFBD2E"/>
-  <circle cx="64" cy="31" r="5" fill="#27C93F"/>
-  <rect x="84" y="20" width="216" height="22" fill="#1E202A" stroke="#2D3040"/>
-  <circle cx="97" cy="31" r="3.5" fill="#9ECE6A"/>
-  <text x="108" y="34.74" font-weight="600" font-size="11" fill="#E4E8F2">app · nvim | claude</text>
-  <rect x="306" y="20" width="86" height="22" fill="#14151B" stroke="#20222E"/>
-  <text x="320.65" y="34.57" font-size="10.5" fill="#8C95AB">zsh · dev</text>
-  <text x="703.8" y="34.57" font-weight="600" font-size="10.5" fill="#8C95AB">3. Ref / Paste</text>
-  <rect x="20" y="54" width="468" height="376" fill="#111218" stroke="#3B4261"/>
-  <rect x="494" y="54" width="306" height="376" fill="#111218" stroke="#242736"/>
-  <rect x="508" y="68" width="18" height="12" fill="#D97757"/>
-  <rect x="512" y="71" width="3" height="3" fill="#111218"/>
-  <rect x="519" y="71" width="3" height="3" fill="#111218"/>
-  <rect x="510" y="80" width="3" height="3" fill="#D97757"/>
-  <rect x="515" y="80" width="3" height="3" fill="#D97757"/>
-  <rect x="521" y="80" width="3" height="3" fill="#D97757"/>
-  <text x="534" y="76.91" font-weight="700" font-size="11.5" fill="#E4E8F2">Claude Code</text>
-  <text x="534" y="89.4" font-size="10" fill="#8C95AB">Opus · ~/code/app</text>
-  <rect x="506" y="98" width="282" height="1" fill="#242736"/>
-  <rect x="506" y="378" width="282" height="1" fill="#242736"/>
-  <rect x="506" y="406" width="282" height="1" fill="#242736"/>
-  <text x="508" y="421.4" font-size="10" fill="#768099">⏵⏵ accept edits on · shift+tab</text>
-  <rect x="21" y="55" width="466" height="22" fill="#232635"/>
-  <rect x="21" y="77" width="466" height="1" fill="#7AA2F7"/>
-  <text x="30" y="69.4" font-weight="600" font-size="10" fill="#7AA2F7">brief (1 staged) — ge expand | &lt;leader&gt;S paste</text>
-  <text x="34" y="107.91" font-weight="600" font-size="11.5" fill="#E4E8F2">Add rate-limiting middleware to these routes:</text>
-  <rect x="29" y="122" width="450" height="22" fill="#1A1C26" stroke="#7DCFFF"/>
-  <text x="36" y="136.74" font-weight="600" font-size="11" fill="#7DCFFF">src/router.ts:18-45</text>
-  <text x="388" y="136.4" font-size="10" fill="#8C95AB" class="a m1">28 lines (ref)</text>
-  <text x="388" y="136.4" font-size="10" fill="#8C95AB" class="a m2">28 lines (ref)</text>
-  <text x="424" y="136.4" font-size="10" fill="#9ECE6A" class="a m3">expanded</text>
+  <rect x="4" y="4" width="796" height="426" rx="14" fill="var(--chrome)" stroke="var(--tabBorder)" stroke-width="1.5"/>
+  <circle cx="22" cy="21" r="5" fill="#FF5F56"/>
+  <circle cx="38" cy="21" r="5" fill="#FFBD2E"/>
+  <circle cx="54" cy="21" r="5" fill="#27C93F"/>
+  <rect x="74" y="10" width="216" height="22" rx="6" fill="var(--tabActive)" stroke="var(--tabBorder)"/>
+  <circle cx="87" cy="21" r="3.5" fill="var(--green)"/>
+  <text x="98" y="24.74" font-weight="600" font-size="11" fill="var(--fg)">app · nvim | claude</text>
+  <rect x="296" y="10" width="86" height="22" rx="6" fill="var(--chrome)" stroke="var(--tabInactiveBorder)"/>
+  <text x="310.65" y="24.57" font-size="10.5" fill="var(--muted)">zsh · dev</text>
+  <text x="392.1" y="25.42" font-size="13" fill="var(--dim)">+</text>
+  <rect x="10" y="44" width="470" height="380" rx="9" fill="var(--blockBg)" stroke="var(--blockFocus)"/>
+  <rect x="486" y="44" width="308" height="380" rx="9" fill="var(--blockBg)" stroke="var(--blockBorder)"/>
+  <rect x="500" y="58" width="18" height="12" rx="2" fill="var(--claude)"/>
+  <rect x="504" y="61" width="3" height="3" fill="var(--blockBg)"/>
+  <rect x="511" y="61" width="3" height="3" fill="var(--blockBg)"/>
+  <rect x="502" y="70" width="3" height="3" fill="var(--claude)"/>
+  <rect x="507" y="70" width="3" height="3" fill="var(--claude)"/>
+  <rect x="513" y="70" width="3" height="3" fill="var(--claude)"/>
+  <text x="526" y="66.91" font-weight="700" font-size="11.5" fill="var(--fg)">Claude Code</text>
+  <text x="526" y="79.4" font-size="10" fill="var(--muted)">Opus · ~/code/app</text>
+  <rect x="498" y="88" width="284" height="1" fill="var(--blockBorder)"/>
+  <rect x="498" y="372" width="284" height="1" fill="var(--blockBorder)"/>
+  <rect x="498" y="400" width="284" height="1" fill="var(--blockBorder)"/>
+  <text x="500" y="415.4" font-size="10" fill="var(--dim)">⏵⏵ accept edits on · shift+tab</text>
+  <rect x="11" y="45" width="468" height="22" rx="7" fill="var(--surfaceHi)"/>
+  <rect x="11" y="67" width="468" height="1" fill="var(--blue)"/>
+  <text x="20" y="59.4" font-weight="600" font-size="10" fill="var(--blue)">brief (1 staged) — ge expand | &lt;leader&gt;S paste</text>
+  <text x="24" y="97.91" font-weight="600" font-size="11.5" fill="var(--fg)">Add rate-limiting middleware to these routes:</text>
+  <rect x="19" y="112" width="452" height="22" rx="4" fill="var(--surface)" stroke="var(--cyan)"/>
+  <text x="26" y="126.74" font-weight="600" font-size="11" fill="var(--cyan)">src/router.ts:18-45</text>
+  <text x="380" y="126.4" font-size="10" fill="var(--muted)" class="a m1">28 lines (ref)</text>
+  <text x="380" y="126.4" font-size="10" fill="var(--muted)" class="a m2">28 lines (ref)</text>
+  <text x="416" y="126.4" font-size="10" fill="var(--green)" class="a m3">expanded</text>
   <g class="a m5">
-    <g class="a m4" font-size="10.5" fill="#E4E8F2">
-      <rect x="31" y="150" width="446" height="132" fill="#14151B" stroke="#242736"/>
-      <text x="40" y="169.57" fill="#8C95AB">```ts</text>
-      <text><tspan x="40" y="187.57" fill="#BB9AF7">const </tspan><tspan x="77.8">api = </tspan><tspan x="115.6" fill="#7AA2F7">Router</tspan><tspan x="153.4">();</tspan></text>
-      <text><tspan x="40" y="205.57">api.</tspan><tspan x="65.2" fill="#7AA2F7">post</tspan><tspan x="90.4">(</tspan><tspan x="96.7" fill="#9ECE6A">'/login'</tspan><tspan x="147.1">, handleLogin);</tspan></text>
-      <text><tspan x="40" y="223.57">api.</tspan><tspan x="65.2" fill="#7AA2F7">post</tspan><tspan x="90.4">(</tspan><tspan x="96.7" fill="#9ECE6A">'/refresh'</tspan><tspan x="159.7">, handleRefresh);</tspan></text>
-      <text><tspan x="40" y="241.57">api.</tspan><tspan x="65.2" fill="#7AA2F7">get</tspan><tspan x="84.1">(</tspan><tspan x="90.4" fill="#9ECE6A">'/me'</tspan><tspan x="121.9">, requireAuth, getProfile);</tspan></text>
-      <text x="40" y="259.57" fill="#8C95AB">```</text>
+    <g class="a m4" font-size="10.5" fill="var(--fg)">
+      <rect x="21" y="140" width="448" height="132" rx="6" fill="var(--chrome)" stroke="var(--blockBorder)"/>
+      <text x="30" y="159.57" fill="var(--muted)">```ts</text>
+      <text><tspan x="30" y="177.57" fill="var(--purple)">const </tspan><tspan x="67.8">api = </tspan><tspan x="105.6" fill="var(--blue)">Router</tspan><tspan x="143.4">();</tspan></text>
+      <text><tspan x="30" y="195.57">api.</tspan><tspan x="55.2" fill="var(--blue)">post</tspan><tspan x="80.4">(</tspan><tspan x="86.7" fill="var(--green)">'/login'</tspan><tspan x="137.1">, handleLogin);</tspan></text>
+      <text><tspan x="30" y="213.57">api.</tspan><tspan x="55.2" fill="var(--blue)">post</tspan><tspan x="80.4">(</tspan><tspan x="86.7" fill="var(--green)">'/refresh'</tspan><tspan x="149.7">, handleRefresh);</tspan></text>
+      <text><tspan x="30" y="231.57">api.</tspan><tspan x="55.2" fill="var(--blue)">get</tspan><tspan x="74.1">(</tspan><tspan x="80.4" fill="var(--green)">'/me'</tspan><tspan x="111.9">, requireAuth, getProfile);</tspan></text>
+      <text x="30" y="249.57" fill="var(--muted)">```</text>
     </g>
   </g>
   <use class="a m1" href="#u1"/>
   <use class="a m2" href="#u1"/>
-  <rect x="21" y="394" width="466" height="18" fill="#1A1C26"/>
-  <rect x="21" y="394" width="57.2" height="18" fill="#9ECE6A"/>
-  <text x="31.6" y="406.4" font-weight="700" font-size="10" fill="#111218">NORMAL</text>
-  <text x="87.2" y="406.4" font-size="10" fill="#8C95AB">main</text>
-  <text x="123.2" y="406.4" font-weight="600" font-size="10" fill="#E4E8F2">brief://composer</text>
-  <text x="388" y="406.4" font-weight="600" font-size="10" fill="#7DCFFF">brief:1 @claude</text>
-  <text x="508" y="395.74" font-size="11" fill="#8C95AB" class="a m6">❯</text>
-  <circle r="5" fill="#E0AF68" class="a m7"/>
+  <rect x="11" y="388" width="468" height="18" fill="var(--surface)"/>
+  <rect x="11" y="388" width="57.2" height="18" fill="var(--green)"/>
+  <text x="21.6" y="400.4" font-weight="700" font-size="10" fill="var(--modeFg)">NORMAL</text>
+  <text x="77.2" y="400.4" font-size="10" fill="var(--muted)">main</text>
+  <text x="113.2" y="400.4" font-weight="600" font-size="10" fill="var(--fg)">brief://composer</text>
+  <text x="380" y="400.4" font-weight="600" font-size="10" fill="var(--cyan)">brief:1 @claude</text>
+  <text x="500" y="389.74" font-size="11" fill="var(--muted)" class="a m6">❯</text>
+  <circle r="5" fill="var(--amber)" class="a m7"/>
   <g class="a m10">
     <animateTransform attributeName="transform" type="scale" values="1;0;1" keyTimes="0;0.07813;0.67501" calcMode="discrete" dur="6.4s" repeatCount="indefinite"/>
-    <g class="a m9" font-size="10.5" fill="#8C95AB">
-      <rect x="506" y="302" width="282" height="72" fill="#1A1C24" stroke="#E0AF68" stroke-width="1.5"/>
-      <text x="514" y="323.57" fill="#E4E8F2">❯ Add rate-limiting</text>
-      <text x="514" y="339.57" xml:space="preserve" fill="#E4E8F2">  middleware to routes:</text>
-      <text x="514" y="357.57" xml:space="preserve" fill="#7DCFFF">  src/router.ts:18-45</text>
-      <rect x="656" y="348" width="6" height="12" fill="#E0AF68" class="a m8"/>
-      <text x="508" y="147.57" font-weight="600" fill="#E0AF68">Pasted (no Enter)</text>
-      <text x="508" y="165.4" font-size="10">Edit or add follow-ups</text>
-      <text x="508" y="181.4" font-size="10">before pressing Enter</text>
-      <text x="508" y="197.4" font-size="10">in Claude Code.</text>
+    <g class="a m9" font-size="10.5" fill="var(--muted)">
+      <rect x="498" y="296" width="284" height="72" rx="6" fill="var(--claudePromptBg)" stroke="var(--amber)" stroke-width="1.5"/>
+      <text x="506" y="317.57" fill="var(--fg)">❯ Add rate-limiting</text>
+      <text x="506" y="333.57" xml:space="preserve" fill="var(--fg)">  middleware to routes:</text>
+      <text x="506" y="351.57" xml:space="preserve" fill="var(--cyan)">  src/router.ts:18-45</text>
+      <rect x="648" y="342" width="6" height="12" fill="var(--amber)" class="a m8"/>
+      <text x="500" y="137.57" font-weight="600" fill="var(--amber)">Pasted (no Enter)</text>
+      <text x="500" y="155.4" font-size="10">Edit or add follow-ups</text>
+      <text x="500" y="171.4" font-size="10">before pressing Enter</text>
+      <text x="500" y="187.4" font-size="10">in Claude Code.</text>
     </g>
   </g>
-  <g transform="translate(254 376)" style="transform-origin:254px 376px" class="a m11">
-    <rect x="-52" y="-12" width="104" height="24" fill="#1E2233" stroke="#7AA2F7" stroke-width="1.5"/>
-    <text x="-33" y="3.74" font-weight="700" font-size="11" xml:space="preserve" fill="#7AA2F7">ge  expand</text>
+  <g transform="translate(245 370)" style="transform-origin:245px 370px" class="a m11">
+    <rect x="-52" y="-12" width="104" height="24" rx="6" fill="var(--keyBg)" stroke="var(--keyBorder)" stroke-width="1.5"/>
+    <text x="-33" y="3.74" font-weight="700" font-size="11" xml:space="preserve" fill="var(--blue)">ge  expand</text>
   </g>
-  <g transform="translate(254 376)" style="transform-origin:254px 376px" class="a m12">
-    <rect x="-59.8" y="-12" width="119.6" height="24" fill="#1E2233" stroke="#7AA2F7" stroke-width="1.5"/>
-    <text x="-39.6" y="3.74" font-weight="700" font-size="11" xml:space="preserve" fill="#7AA2F7">ge  collapse</text>
+  <g transform="translate(245 370)" style="transform-origin:245px 370px" class="a m12">
+    <rect x="-59.8" y="-12" width="119.6" height="24" rx="6" fill="var(--keyBg)" stroke="var(--keyBorder)" stroke-width="1.5"/>
+    <text x="-39.6" y="3.74" font-weight="700" font-size="11" xml:space="preserve" fill="var(--blue)">ge  collapse</text>
   </g>
-  <g transform="translate(254 376)" style="transform-origin:254px 376px" class="a m13">
-    <rect x="-94.9" y="-12" width="189.8" height="24" fill="#1E2233" stroke="#7AA2F7" stroke-width="1.5"/>
-    <text x="-69.3" y="3.74" font-weight="700" font-size="11" xml:space="preserve" fill="#7AA2F7">&lt;leader&gt;S  paste only</text>
+  <g transform="translate(245 370)" style="transform-origin:245px 370px" class="a m13">
+    <rect x="-94.9" y="-12" width="189.8" height="24" rx="6" fill="var(--keyBg)" stroke="var(--keyBorder)" stroke-width="1.5"/>
+    <text x="-69.3" y="3.74" font-weight="700" font-size="11" xml:space="preserve" fill="var(--blue)">&lt;leader&gt;S  paste only</text>
   </g>
 </svg>
